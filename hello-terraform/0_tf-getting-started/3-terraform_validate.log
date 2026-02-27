@@ -1,0 +1,67 @@
+2026-01-19T01:38:48.495+0800 [INFO]  Terraform version: 1.14.2
+2026-01-19T01:38:48.496+0800 [DEBUG] using github.com/hashicorp/go-tfe v1.94.0
+2026-01-19T01:38:48.496+0800 [DEBUG] using github.com/hashicorp/hcl/v2 v2.24.0
+2026-01-19T01:38:48.496+0800 [DEBUG] using github.com/hashicorp/terraform-svchost v0.1.1
+2026-01-19T01:38:48.496+0800 [DEBUG] using github.com/zclconf/go-cty v1.16.3
+2026-01-19T01:38:48.496+0800 [INFO]  Go runtime version: go1.25.5
+2026-01-19T01:38:48.496+0800 [INFO]  CLI args: []string{"terraform", "fmt"}
+2026-01-19T01:38:48.496+0800 [DEBUG] Attempting to open CLI config file: /Users/ayekhantkhantpo/.terraformrc
+2026-01-19T01:38:48.496+0800 [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2026-01-19T01:38:48.496+0800 [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2026-01-19T01:38:48.496+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/.terraform.d/plugins
+2026-01-19T01:38:48.496+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/Library/Application Support/io.terraform/plugins
+2026-01-19T01:38:48.496+0800 [DEBUG] ignoring non-existing provider search directory /Library/Application Support/io.terraform/plugins
+2026-01-19T01:38:48.497+0800 [INFO]  CLI command args: []string{"fmt"}
+2026-01-19T01:39:00.001+0800 [INFO]  Terraform version: 1.14.2
+2026-01-19T01:39:00.002+0800 [DEBUG] using github.com/hashicorp/go-tfe v1.94.0
+2026-01-19T01:39:00.002+0800 [DEBUG] using github.com/hashicorp/hcl/v2 v2.24.0
+2026-01-19T01:39:00.002+0800 [DEBUG] using github.com/hashicorp/terraform-svchost v0.1.1
+2026-01-19T01:39:00.002+0800 [DEBUG] using github.com/zclconf/go-cty v1.16.3
+2026-01-19T01:39:00.002+0800 [INFO]  Go runtime version: go1.25.5
+2026-01-19T01:39:00.002+0800 [INFO]  CLI args: []string{"terraform", "validate"}
+2026-01-19T01:39:00.002+0800 [DEBUG] Attempting to open CLI config file: /Users/ayekhantkhantpo/.terraformrc
+2026-01-19T01:39:00.002+0800 [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2026-01-19T01:39:00.002+0800 [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2026-01-19T01:39:00.002+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/.terraform.d/plugins
+2026-01-19T01:39:00.002+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/Library/Application Support/io.terraform/plugins
+2026-01-19T01:39:00.002+0800 [DEBUG] ignoring non-existing provider search directory /Library/Application Support/io.terraform/plugins
+2026-01-19T01:39:00.002+0800 [INFO]  CLI command args: []string{"validate"}
+2026-01-19T01:39:00.768+0800 [DEBUG] checking for provisioner in "."
+2026-01-19T01:39:00.769+0800 [DEBUG] checking for provisioner in "/opt/homebrew/bin"
+2026-01-19T01:39:00.771+0800 [DEBUG] created provider logger: level=debug
+2026-01-19T01:39:00.771+0800 [INFO]  provider: configuring client automatic mTLS
+2026-01-19T01:39:00.788+0800 [DEBUG] provider: starting plugin: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5 args=[".terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5"]
+2026-01-19T01:39:00.809+0800 [DEBUG] provider: plugin started: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5 pid=26061
+2026-01-19T01:39:00.809+0800 [DEBUG] provider: waiting for RPC address: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5
+2026-01-19T01:39:01.054+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Starting github.com/hashicorp/terraform-provider-aws@6.28.0 (go1.25.5)...
+2026-01-19T01:39:01.054+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Creating Terraform AWS Provider (SDKv2-style)...
+2026-01-19T01:39:01.106+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Initializing Terraform AWS Provider (SDKv2-style)...
+2026-01-19T01:39:01.127+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Creating Terraform AWS Provider (Framework-style)...
+2026-01-19T01:39:01.169+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Initializing Terraform AWS Provider (Framework-style)...
+2026-01-19T01:39:01.172+0800 [INFO]  provider.terraform-provider-aws_v6.28.0_x5: configuring server automatic mTLS: timestamp="2026-01-19T01:39:01.170+0800"
+2026-01-19T01:39:01.181+0800 [DEBUG] provider: using plugin: version=5
+2026-01-19T01:39:01.181+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: plugin address: address=/var/folders/cs/d04nq56s2bl789cznvl13mxw0000gp/T/plugin3295733036 network=unix timestamp="2026-01-19T01:39:01.181+0800"
+2026-01-19T01:39:02.133+0800 [DEBUG] provider.stdio: received EOF, stopping recv loop: err="rpc error: code = Unavailable desc = error reading from server: EOF"
+2026-01-19T01:39:02.138+0800 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5 id=26061
+2026-01-19T01:39:02.138+0800 [DEBUG] provider: plugin exited
+2026-01-19T01:39:02.138+0800 [DEBUG] Building and walking validate graph
+2026-01-19T01:39:02.141+0800 [DEBUG] ProviderTransformer: "data.aws_caller_identity.master-aws-account" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-19T01:39:02.141+0800 [DEBUG] ReferenceTransformer: "data.aws_caller_identity.master-aws-account" references: []
+2026-01-19T01:39:02.142+0800 [DEBUG] ReferenceTransformer: "provider[\"registry.terraform.io/hashicorp/aws\"]" references: []
+2026-01-19T01:39:02.142+0800 [DEBUG] Starting graph walk: walkValidate
+2026-01-19T01:39:02.144+0800 [DEBUG] created provider logger: level=debug
+2026-01-19T01:39:02.144+0800 [INFO]  provider: configuring client automatic mTLS
+2026-01-19T01:39:02.149+0800 [DEBUG] provider: starting plugin: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5 args=[".terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5"]
+2026-01-19T01:39:02.169+0800 [DEBUG] provider: plugin started: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5 pid=26064
+2026-01-19T01:39:02.169+0800 [DEBUG] provider: waiting for RPC address: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5
+2026-01-19T01:39:02.322+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Starting github.com/hashicorp/terraform-provider-aws@6.28.0 (go1.25.5)...
+2026-01-19T01:39:02.322+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Creating Terraform AWS Provider (SDKv2-style)...
+2026-01-19T01:39:02.351+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Initializing Terraform AWS Provider (SDKv2-style)...
+2026-01-19T01:39:02.368+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Creating Terraform AWS Provider (Framework-style)...
+2026-01-19T01:39:02.384+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Initializing Terraform AWS Provider (Framework-style)...
+2026-01-19T01:39:02.386+0800 [INFO]  provider.terraform-provider-aws_v6.28.0_x5: configuring server automatic mTLS: timestamp="2026-01-19T01:39:02.386+0800"
+2026-01-19T01:39:02.396+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: plugin address: address=/var/folders/cs/d04nq56s2bl789cznvl13mxw0000gp/T/plugin661819493 network=unix timestamp="2026-01-19T01:39:02.396+0800"
+2026-01-19T01:39:02.396+0800 [DEBUG] provider: using plugin: version=5
+2026-01-19T01:39:02.511+0800 [DEBUG] provider.stdio: received EOF, stopping recv loop: err="rpc error: code = Unavailable desc = error reading from server: EOF"
+2026-01-19T01:39:02.514+0800 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5 id=26064
+2026-01-19T01:39:02.514+0800 [DEBUG] provider: plugin exited

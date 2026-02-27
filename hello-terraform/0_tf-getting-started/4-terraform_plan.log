@@ -1,0 +1,124 @@
+2026-01-19T01:46:48.137+0800 [INFO]  Terraform version: 1.14.2
+2026-01-19T01:46:48.137+0800 [DEBUG] using github.com/hashicorp/go-tfe v1.94.0
+2026-01-19T01:46:48.137+0800 [DEBUG] using github.com/hashicorp/hcl/v2 v2.24.0
+2026-01-19T01:46:48.137+0800 [DEBUG] using github.com/hashicorp/terraform-svchost v0.1.1
+2026-01-19T01:46:48.137+0800 [DEBUG] using github.com/zclconf/go-cty v1.16.3
+2026-01-19T01:46:48.137+0800 [INFO]  Go runtime version: go1.25.5
+2026-01-19T01:46:48.137+0800 [INFO]  CLI args: []string{"terraform", "plan"}
+2026-01-19T01:46:48.137+0800 [DEBUG] Attempting to open CLI config file: /Users/ayekhantkhantpo/.terraformrc
+2026-01-19T01:46:48.137+0800 [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2026-01-19T01:46:48.138+0800 [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2026-01-19T01:46:48.138+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/.terraform.d/plugins
+2026-01-19T01:46:48.138+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/Library/Application Support/io.terraform/plugins
+2026-01-19T01:46:48.138+0800 [DEBUG] ignoring non-existing provider search directory /Library/Application Support/io.terraform/plugins
+2026-01-19T01:46:48.138+0800 [INFO]  CLI command args: []string{"plan"}
+2026-01-19T01:46:48.873+0800 [DEBUG] checking for provisioner in "."
+2026-01-19T01:46:48.875+0800 [DEBUG] checking for provisioner in "/opt/homebrew/bin"
+2026-01-19T01:46:48.878+0800 [INFO]  backend/local: starting Plan operation
+2026-01-19T01:46:48.885+0800 [DEBUG] created provider logger: level=debug
+2026-01-19T01:46:48.885+0800 [INFO]  provider: configuring client automatic mTLS
+2026-01-19T01:46:48.895+0800 [DEBUG] provider: starting plugin: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5 args=[".terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5"]
+2026-01-19T01:46:48.921+0800 [DEBUG] provider: plugin started: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5 pid=27233
+2026-01-19T01:46:48.921+0800 [DEBUG] provider: waiting for RPC address: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5
+2026-01-19T01:46:49.140+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Starting github.com/hashicorp/terraform-provider-aws@6.28.0 (go1.25.5)...
+2026-01-19T01:46:49.140+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Creating Terraform AWS Provider (SDKv2-style)...
+2026-01-19T01:46:49.192+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Initializing Terraform AWS Provider (SDKv2-style)...
+2026-01-19T01:46:49.210+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Creating Terraform AWS Provider (Framework-style)...
+2026-01-19T01:46:49.252+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Initializing Terraform AWS Provider (Framework-style)...
+2026-01-19T01:46:49.254+0800 [INFO]  provider.terraform-provider-aws_v6.28.0_x5: configuring server automatic mTLS: timestamp="2026-01-19T01:46:49.254+0800"
+2026-01-19T01:46:49.264+0800 [DEBUG] provider: using plugin: version=5
+2026-01-19T01:46:49.265+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: plugin address: address=/var/folders/cs/d04nq56s2bl789cznvl13mxw0000gp/T/plugin3588507540 network=unix timestamp="2026-01-19T01:46:49.264+0800"
+2026-01-19T01:46:50.208+0800 [DEBUG] provider.stdio: received EOF, stopping recv loop: err="rpc error: code = Unavailable desc = error reading from server: EOF"
+2026-01-19T01:46:50.213+0800 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5 id=27233
+2026-01-19T01:46:50.213+0800 [DEBUG] provider: plugin exited
+2026-01-19T01:46:50.214+0800 [DEBUG] Building and walking validate graph
+2026-01-19T01:46:50.214+0800 [DEBUG] ProviderTransformer: "data.aws_caller_identity.master-aws-account" (*terraform.NodeValidatableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-19T01:46:50.214+0800 [DEBUG] ReferenceTransformer: "data.aws_caller_identity.master-aws-account" references: []
+2026-01-19T01:46:50.214+0800 [DEBUG] ReferenceTransformer: "provider[\"registry.terraform.io/hashicorp/aws\"]" references: []
+2026-01-19T01:46:50.215+0800 [DEBUG] Starting graph walk: walkValidate
+2026-01-19T01:46:50.215+0800 [DEBUG] created provider logger: level=debug
+2026-01-19T01:46:50.215+0800 [INFO]  provider: configuring client automatic mTLS
+2026-01-19T01:46:50.219+0800 [DEBUG] provider: starting plugin: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5 args=[".terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5"]
+2026-01-19T01:46:50.240+0800 [DEBUG] provider: plugin started: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5 pid=27237
+2026-01-19T01:46:50.240+0800 [DEBUG] provider: waiting for RPC address: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5
+2026-01-19T01:46:50.390+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Starting github.com/hashicorp/terraform-provider-aws@6.28.0 (go1.25.5)...
+2026-01-19T01:46:50.390+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Creating Terraform AWS Provider (SDKv2-style)...
+2026-01-19T01:46:50.417+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Initializing Terraform AWS Provider (SDKv2-style)...
+2026-01-19T01:46:50.433+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Creating Terraform AWS Provider (Framework-style)...
+2026-01-19T01:46:50.449+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Initializing Terraform AWS Provider (Framework-style)...
+2026-01-19T01:46:50.450+0800 [INFO]  provider.terraform-provider-aws_v6.28.0_x5: configuring server automatic mTLS: timestamp="2026-01-19T01:46:50.450+0800"
+2026-01-19T01:46:50.460+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: plugin address: network=unix address=/var/folders/cs/d04nq56s2bl789cznvl13mxw0000gp/T/plugin3641634567 timestamp="2026-01-19T01:46:50.460+0800"
+2026-01-19T01:46:50.460+0800 [DEBUG] provider: using plugin: version=5
+2026-01-19T01:46:50.568+0800 [DEBUG] provider.stdio: received EOF, stopping recv loop: err="rpc error: code = Unavailable desc = error reading from server: EOF"
+2026-01-19T01:46:50.571+0800 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5 id=27237
+2026-01-19T01:46:50.571+0800 [DEBUG] provider: plugin exited
+2026-01-19T01:46:50.571+0800 [INFO]  backend/local: plan calling Plan
+2026-01-19T01:46:50.573+0800 [DEBUG] Building and walking plan graph for NormalMode
+2026-01-19T01:46:50.574+0800 [DEBUG] ProviderTransformer: "data.aws_caller_identity.master-aws-account (expand)" (*terraform.nodeExpandPlannableResource) needs provider["registry.terraform.io/hashicorp/aws"]
+2026-01-19T01:46:50.574+0800 [DEBUG] ReferenceTransformer: "data.aws_caller_identity.master-aws-account (expand)" references: []
+2026-01-19T01:46:50.574+0800 [DEBUG] ReferenceTransformer: "provider[\"registry.terraform.io/hashicorp/aws\"]" references: []
+2026-01-19T01:46:50.574+0800 [DEBUG] Starting graph walk: walkPlan
+2026-01-19T01:46:50.575+0800 [DEBUG] created provider logger: level=debug
+2026-01-19T01:46:50.575+0800 [INFO]  provider: configuring client automatic mTLS
+2026-01-19T01:46:50.579+0800 [DEBUG] provider: starting plugin: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5 args=[".terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5"]
+2026-01-19T01:46:50.600+0800 [DEBUG] provider: plugin started: path=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5 pid=27238
+2026-01-19T01:46:50.600+0800 [DEBUG] provider: waiting for RPC address: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5
+2026-01-19T01:46:50.751+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Starting github.com/hashicorp/terraform-provider-aws@6.28.0 (go1.25.5)...
+2026-01-19T01:46:50.751+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Creating Terraform AWS Provider (SDKv2-style)...
+2026-01-19T01:46:50.778+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Initializing Terraform AWS Provider (SDKv2-style)...
+2026-01-19T01:46:50.796+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Creating Terraform AWS Provider (Framework-style)...
+2026-01-19T01:46:50.808+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Initializing Terraform AWS Provider (Framework-style)...
+2026-01-19T01:46:50.811+0800 [INFO]  provider.terraform-provider-aws_v6.28.0_x5: configuring server automatic mTLS: timestamp="2026-01-19T01:46:50.810+0800"
+2026-01-19T01:46:50.820+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: plugin address: address=/var/folders/cs/d04nq56s2bl789cznvl13mxw0000gp/T/plugin711307754 network=unix timestamp="2026-01-19T01:46:50.820+0800"
+2026-01-19T01:46:50.820+0800 [DEBUG] provider: using plugin: version=5
+2026-01-19T01:46:50.921+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Configuring Terraform AWS Provider: tf_mux_provider="*schema.GRPCProviderServer" tf_provider_addr=registry.terraform.io/hashicorp/aws tf_rpc=ConfigureProvider @caller=github.com/hashicorp/terraform-provider-aws/internal/conns/config.go:147 tf_req_id=768e01c3-97dd-aeed-b8f7-0470fe0ae3c0 @module=aws timestamp="2026-01-19T01:46:50.921+0800"
+2026-01-19T01:46:50.921+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Resolving credentials provider: tf_req_id=768e01c3-97dd-aeed-b8f7-0470fe0ae3c0 tf_rpc=ConfigureProvider @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.70/logging/tf_logger.go:47 @module=aws.aws-base tf_mux_provider="*schema.GRPCProviderServer" tf_provider_addr=registry.terraform.io/hashicorp/aws timestamp="2026-01-19T01:46:50.921+0800"
+2026-01-19T01:46:50.922+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Setting profile: tf_mux_provider="*schema.GRPCProviderServer" tf_provider_addr=registry.terraform.io/hashicorp/aws tf_rpc=ConfigureProvider @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.70/logging/tf_logger.go:47 tf_aws.profile.source=provider tf_req_id=768e01c3-97dd-aeed-b8f7-0470fe0ae3c0 @module=aws.aws-base tf_aws.profile=master-programmatic-admin timestamp="2026-01-19T01:46:50.921+0800"
+2026-01-19T01:46:50.922+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Loading configuration: tf_mux_provider="*schema.GRPCProviderServer" tf_provider_addr=registry.terraform.io/hashicorp/aws tf_req_id=768e01c3-97dd-aeed-b8f7-0470fe0ae3c0 @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.70/logging/tf_logger.go:47 @module=aws.aws-base tf_rpc=ConfigureProvider timestamp="2026-01-19T01:46:50.922+0800"
+2026-01-19T01:46:50.923+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Retrieving credentials: tf_rpc=ConfigureProvider @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.70/logging/tf_logger.go:47 @module=aws.aws-base tf_mux_provider="*schema.GRPCProviderServer" tf_provider_addr=registry.terraform.io/hashicorp/aws tf_req_id=768e01c3-97dd-aeed-b8f7-0470fe0ae3c0 timestamp="2026-01-19T01:46:50.923+0800"
+2026-01-19T01:46:50.923+0800 [INFO]  provider.terraform-provider-aws_v6.28.0_x5: Retrieved credentials: tf_mux_provider="*schema.GRPCProviderServer" tf_provider_addr=registry.terraform.io/hashicorp/aws tf_req_id=768e01c3-97dd-aeed-b8f7-0470fe0ae3c0 tf_aws.credentials_source="SharedConfigCredentials: /Users/ayekhantkhantpo/.aws/credentials" tf_rpc=ConfigureProvider @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.70/logging/tf_logger.go:39 @module=aws.aws-base timestamp="2026-01-19T01:46:50.923+0800"
+2026-01-19T01:46:50.923+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Loading configuration: @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.70/logging/tf_logger.go:47 @module=aws.aws-base tf_req_id=768e01c3-97dd-aeed-b8f7-0470fe0ae3c0 tf_rpc=ConfigureProvider tf_mux_provider="*schema.GRPCProviderServer" tf_provider_addr=registry.terraform.io/hashicorp/aws timestamp="2026-01-19T01:46:50.923+0800"
+2026-01-19T01:46:50.924+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Retrieving AWS account details: tf_mux_provider="*schema.GRPCProviderServer" tf_provider_addr=registry.terraform.io/hashicorp/aws @caller=github.com/hashicorp/terraform-provider-aws/internal/conns/config.go:171 @module=aws tf_req_id=768e01c3-97dd-aeed-b8f7-0470fe0ae3c0 tf_rpc=ConfigureProvider timestamp="2026-01-19T01:46:50.924+0800"
+2026-01-19T01:46:50.924+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: Retrieving caller identity from STS: @module=aws.aws-base tf_mux_provider="*schema.GRPCProviderServer" tf_req_id=768e01c3-97dd-aeed-b8f7-0470fe0ae3c0 tf_provider_addr=registry.terraform.io/hashicorp/aws tf_rpc=ConfigureProvider @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.70/logging/tf_logger.go:47 timestamp="2026-01-19T01:46:50.924+0800"
+2026-01-19T01:46:50.925+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: HTTP Request Sent: http.request.header.content_type=application/x-www-form-urlencoded http.url=https://sts.ap-southeast-1.amazonaws.com/ rpc.method=GetCallerIdentity rpc.service=STS tf_aws.signing_region="" tf_req_id=768e01c3-97dd-aeed-b8f7-0470fe0ae3c0
+  http.request.body=
+  | Action=GetCallerIdentity&Version=2011-06-15
+   http.request.header.amz_sdk_invocation_id=881097e2-7db2-4605-a41f-1ac28ad3de3a http.request_content_length=43 http.user_agent="APN/1.0 HashiCorp/1.0 Terraform/1.14.2 (+https://www.terraform.io) terraform-provider-aws/6.28.0 (+https://registry.terraform.io/providers/hashicorp/aws) aws-sdk-go-v2/1.41.0 ua/2.1 os/macos lang/go#1.25.5 md/GOOS#darwin md/GOARCH#arm64 api/sts#1.41.5 m/n" tf_aws.sdk=aws-sdk-go-v2 tf_rpc=ConfigureProvider @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.70/logging/tf_logger.go:47 http.request.header.amz_sdk_request="attempt=1; max=25" http.request.header.x_amz_date=20260118T174650Z net.peer.name=sts.ap-southeast-1.amazonaws.com tf_mux_provider="*schema.GRPCProviderServer" tf_provider_addr=registry.terraform.io/hashicorp/aws aws.region=ap-southeast-1 http.method=POST rpc.system=aws-api @module=aws.aws-base http.request.header.authorization="AWS4-HMAC-SHA256 Credential=AKIA************OBSY/20260118/ap-southeast-1/sts/aws4_request, SignedHeaders=amz-sdk-invocation-id;amz-sdk-request;content-length;content-type;host;x-amz-date, Signature=*****" timestamp="2026-01-19T01:46:50.925+0800"
+2026-01-19T01:46:51.063+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: HTTP Response Received: aws.region=ap-southeast-1 tf_req_id=768e01c3-97dd-aeed-b8f7-0470fe0ae3c0 tf_rpc=ConfigureProvider http.response_content_length=422 rpc.system=aws-api @module=aws.aws-base
+  http.response.body=
+  | <GetCallerIdentityResponse xmlns="https://sts.amazonaws.com/doc/2011-06-15/">
+  |   <GetCallerIdentityResult>
+  |     <Arn>arn:aws:iam::983426483382:user/master-programmatic-admin</Arn>
+  |     <UserId>AIDA*************TFNR</UserId>
+  |     <Account>983426483382</Account>
+  |   </GetCallerIdentityResult>
+  |   <ResponseMetadata>
+  |     <RequestId>2c037af9-a2e6-4c90-af27-05430af0d3a1</RequestId>
+  |   </ResponseMetadata>
+  | </GetCallerIdentityResponse>
+   http.response.header.x_amz_sts_extended_request_id=MTphcC1zb3V0aGVhc3QtMTpTOjE3Njg3NTg0MTEwNzc6UjpnQ0JYc2xaSg== http.status_code=200 rpc.method=GetCallerIdentity rpc.service=STS tf_mux_provider="*schema.GRPCProviderServer" http.duration=137 http.response.header.content_type=text/xml http.response.header.date="Sun, 18 Jan 2026 17:46:51 GMT" http.response.header.x_amzn_requestid=2c037af9-a2e6-4c90-af27-05430af0d3a1 tf_aws.sdk=aws-sdk-go-v2 tf_aws.signing_region="" tf_provider_addr=registry.terraform.io/hashicorp/aws @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.70/logging/tf_logger.go:47 timestamp="2026-01-19T01:46:51.063+0800"
+2026-01-19T01:46:51.063+0800 [INFO]  provider.terraform-provider-aws_v6.28.0_x5: Retrieved caller identity from STS: tf_rpc=ConfigureProvider tf_provider_addr=registry.terraform.io/hashicorp/aws @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.70/logging/tf_logger.go:39 @module=aws.aws-base tf_mux_provider="*schema.GRPCProviderServer" tf_req_id=768e01c3-97dd-aeed-b8f7-0470fe0ae3c0 timestamp="2026-01-19T01:46:51.063+0800"
+2026-01-19T01:46:51.065+0800 [DEBUG] Resource instance state not found for node "data.aws_caller_identity.master-aws-account", instance data.aws_caller_identity.master-aws-account
+2026-01-19T01:46:51.066+0800 [DEBUG] ReferenceTransformer: "data.aws_caller_identity.master-aws-account" references: []
+2026-01-19T01:46:51.078+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: HTTP Request Sent: tf_mux_provider="*proto5server.Server" tf_provider_addr=registry.terraform.io/hashicorp/aws @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.70/logging/tf_logger.go:45 aws.region=ap-southeast-1 http.request.header.amz_sdk_request="attempt=1; max=25" http.request_content_length=43 http.user_agent="APN/1.0 HashiCorp/1.0 Terraform/1.14.2 (+https://www.terraform.io) terraform-provider-aws/6.28.0 (+https://registry.terraform.io/providers/hashicorp/aws) aws-sdk-go-v2/1.41.0 ua/2.1 os/macos lang/go#1.25.5 md/GOOS#darwin md/GOARCH#arm64 api/sts#1.41.5 m/n" rpc.service=STS tf_data_source_type=aws_caller_identity @module=aws http.method=POST
+  http.request.body=
+  | Action=GetCallerIdentity&Version=2011-06-15
+   rpc.method=GetCallerIdentity tf_rpc=ReadDataSource http.request.header.authorization="AWS4-HMAC-SHA256 Credential=AKIA************OBSY/20260118/ap-southeast-1/sts/aws4_request, SignedHeaders=amz-sdk-invocation-id;amz-sdk-request;content-length;content-type;host;x-amz-date, Signature=*****" http.request.header.content_type=application/x-www-form-urlencoded http.request.header.x_amz_date=20260118T174651Z http.url=https://sts.ap-southeast-1.amazonaws.com/ net.peer.name=sts.ap-southeast-1.amazonaws.com tf_req_id=ced134be-359b-aa4c-71ad-5a2d770cd54d http.request.header.amz_sdk_invocation_id=cc580f3b-6bca-4a52-98e6-252cf516ef3f rpc.system=aws-api tf_aws.sdk=aws-sdk-go-v2 tf_aws.signing_region="" timestamp="2026-01-19T01:46:51.077+0800"
+2026-01-19T01:46:51.096+0800 [DEBUG] provider.terraform-provider-aws_v6.28.0_x5: HTTP Response Received: aws.region=ap-southeast-1
+  http.response.body=
+  | <GetCallerIdentityResponse xmlns="https://sts.amazonaws.com/doc/2011-06-15/">
+  |   <GetCallerIdentityResult>
+  |     <Arn>arn:aws:iam::983426483382:user/master-programmatic-admin</Arn>
+  |     <UserId>AIDA*************TFNR</UserId>
+  |     <Account>983426483382</Account>
+  |   </GetCallerIdentityResult>
+  |   <ResponseMetadata>
+  |     <RequestId>caa89ee6-d350-42b6-ae2d-e5a53f1671d8</RequestId>
+  |   </ResponseMetadata>
+  | </GetCallerIdentityResponse>
+   http.response.header.x_amz_sts_extended_request_id=MTphcC1zb3V0aGVhc3QtMTpTOjE3Njg3NTg0MTExMTY6UjpQVGdIaUZaUw== http.status_code=200 rpc.method=GetCallerIdentity rpc.system=aws-api tf_aws.signing_region="" tf_rpc=ReadDataSource http.duration=18 http.response.header.content_type=text/xml http.response.header.date="Sun, 18 Jan 2026 17:46:51 GMT" tf_data_source_type=aws_caller_identity @caller=github.com/hashicorp/aws-sdk-go-base/v2@v2.0.0-beta.70/logging/tf_logger.go:45 http.response.header.x_amzn_requestid=caa89ee6-d350-42b6-ae2d-e5a53f1671d8 rpc.service=STS tf_aws.sdk=aws-sdk-go-v2 tf_mux_provider="*proto5server.Server" tf_req_id=ced134be-359b-aa4c-71ad-5a2d770cd54d @module=aws http.response_content_length=422 tf_provider_addr=registry.terraform.io/hashicorp/aws timestamp="2026-01-19T01:46:51.096+0800"
+2026-01-19T01:46:51.098+0800 [DEBUG] provider.stdio: received EOF, stopping recv loop: err="rpc error: code = Unavailable desc = error reading from server: EOF"
+2026-01-19T01:46:51.101+0800 [INFO]  provider: plugin process exited: plugin=.terraform/providers/registry.terraform.io/hashicorp/aws/6.28.0/darwin_arm64/terraform-provider-aws_v6.28.0_x5 id=27238
+2026-01-19T01:46:51.101+0800 [DEBUG] provider: plugin exited
+2026-01-19T01:46:51.101+0800 [DEBUG] no planned changes, skipping apply graph check
+2026-01-19T01:46:51.101+0800 [INFO]  backend/local: plan operation completed

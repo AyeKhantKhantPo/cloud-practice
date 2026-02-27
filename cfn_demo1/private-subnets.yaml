@@ -1,0 +1,127 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: "Private Subnets in ap-southeast-1 default VPC"
+Resources:
+  privateSubnet1: # privateSubnet1
+    Type: AWS::EC2::Subnet
+    Properties:
+      AvailabilityZone: "ap-southeast-1a"
+      CidrBlock: "172.31.48.0/20"
+      MapPublicIpOnLaunch: false # Best practice
+      Tags:
+      - Key: Name
+        Value: "default-private-subnet-1"
+      - Key: Region
+        Value: "Singapore"
+      - Key: Environment
+        Value: "Non-Production"
+      VpcId: "vpc-0b2f2de78f0294e49" # REQUIRED: ID of the VPC
+  routeTableforPrivateSubnet1: # routeTableforPrivateSubnet1
+    Type: AWS::EC2::RouteTable
+    Properties:
+      Tags: 
+        - Key: Name
+          Value: "Route Table for Private Subnet 1"
+        - Key: Region
+          Value: "Singapore"
+        - Key: Environment
+          Value: "Non-Production"
+      VpcId: "vpc-0b2f2de78f0294e49"
+  privateSubnet1RouteTableAssociation: # Association between privateSubnet1 and routeTableforPrivateSubnet1
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref privateSubnet1
+      RouteTableId: !Ref routeTableforPrivateSubnet1
+
+  privateSubnet2: # privateSubnet2
+    Type: AWS::EC2::Subnet
+    Properties:
+      AvailabilityZone: "ap-southeast-1b"
+      CidrBlock: "172.31.64.0/20"
+      MapPublicIpOnLaunch: false
+      Tags:
+      - Key: Name
+        Value: "default-private-subnet-2"
+      - Key: Region
+        Value: "Singapore"
+      - Key: Environment
+        Value: "Non-Production"
+      VpcId: "vpc-0b2f2de78f0294e49"
+  routeTableforPrivateSubnet2: # routeTableforPrivateSubnet2
+    Type: AWS::EC2::RouteTable
+    Properties:
+      Tags: 
+        - Key: Name
+          Value: "Route Table for Private Subnet 2"
+        - Key: Region
+          Value: "Singapore"
+        - Key: Environment
+          Value: "Non-Production"
+      VpcId: "vpc-0b2f2de78f0294e49"
+  privateSubnet2RouteTableAssociation: # Association between privateSubnet2 and routeTableforPrivateSubnet2
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref privateSubnet2
+      RouteTableId: !Ref routeTableforPrivateSubnet2
+
+  privateSubnet3: # privateSubnet3
+    Type: AWS::EC2::Subnet
+    Properties:
+      AvailabilityZone: "ap-southeast-1c"
+      CidrBlock: "172.31.80.0/20"
+      MapPublicIpOnLaunch: false
+      Tags:
+      - Key: Name
+        Value: "default-private-subnet-3"
+      - Key: Region
+        Value: "Singapore"
+      - Key: Environment
+        Value: "Non-Production"
+      VpcId: "vpc-0b2f2de78f0294e49"
+  routeTableforPrivateSubnet3: # routeTableforPrivateSubnet3
+    Type: AWS::EC2::RouteTable
+    Properties:
+      Tags: 
+        - Key: Name
+          Value: "Route Table for Private Subnet 3"
+        - Key: Region
+          Value: "Singapore"
+        - Key: Environment
+          Value: "Non-Production"
+      VpcId: "vpc-0b2f2de78f0294e49"
+  privateSubnet3RouteTableAssociation: # Association between privateSubnet3 and routeTableforPrivateSubnet3
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref privateSubnet3
+      RouteTableId: !Ref routeTableforPrivateSubnet3
+
+
+  privateSubnet4: # privateSubnet4
+    Type: AWS::EC2::Subnet
+    Properties:
+      AvailabilityZone: "ap-southeast-1c"
+      CidrBlock: "172.31.96.0/20"
+      MapPublicIpOnLaunch: false
+      Tags:
+      - Key: Name
+        Value: "default-private-subnet-4"
+      - Key: Region
+        Value: "Singapore"
+      - Key: Environment
+        Value: "Non-Production"
+      VpcId: "vpc-0b2f2de78f0294e49"
+  routeTableforPrivateSubnet4: # routeTableforPrivateSubnet4
+    Type: AWS::EC2::RouteTable
+    Properties:
+      Tags: 
+        - Key: Name
+          Value: "Route Table for Private Subnet 4"
+        - Key: Region
+          Value: "Singapore"
+        - Key: Environment
+          Value: "Non-Production"
+      VpcId: "vpc-0b2f2de78f0294e49"
+  privateSubnet4RouteTableAssociation: # Association between privateSubnet4 and routeTableforPrivateSubnet4
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref privateSubnet4
+      RouteTableId: !Ref routeTableforPrivateSubnet4

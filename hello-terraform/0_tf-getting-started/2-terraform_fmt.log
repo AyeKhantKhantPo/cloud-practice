@@ -1,0 +1,14 @@
+2026-01-19T01:32:31.394+0800 [INFO]  Terraform version: 1.14.2
+2026-01-19T01:32:31.394+0800 [DEBUG] using github.com/hashicorp/go-tfe v1.94.0
+2026-01-19T01:32:31.394+0800 [DEBUG] using github.com/hashicorp/hcl/v2 v2.24.0
+2026-01-19T01:32:31.394+0800 [DEBUG] using github.com/hashicorp/terraform-svchost v0.1.1
+2026-01-19T01:32:31.394+0800 [DEBUG] using github.com/zclconf/go-cty v1.16.3
+2026-01-19T01:32:31.394+0800 [INFO]  Go runtime version: go1.25.5
+2026-01-19T01:32:31.394+0800 [INFO]  CLI args: []string{"terraform", "fmt"}
+2026-01-19T01:32:31.394+0800 [DEBUG] Attempting to open CLI config file: /Users/ayekhantkhantpo/.terraformrc
+2026-01-19T01:32:31.394+0800 [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2026-01-19T01:32:31.395+0800 [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2026-01-19T01:32:31.395+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/.terraform.d/plugins
+2026-01-19T01:32:31.395+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/Library/Application Support/io.terraform/plugins
+2026-01-19T01:32:31.395+0800 [DEBUG] ignoring non-existing provider search directory /Library/Application Support/io.terraform/plugins
+2026-01-19T01:32:31.396+0800 [INFO]  CLI command args: []string{"fmt"}

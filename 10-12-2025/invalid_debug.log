@@ -1,0 +1,148 @@
+aws ec2 describe-vpcs --profile master-programmatic-admin --debug 
+2025-12-10 02:25:36,646 - MainThread - awscli.clidriver - DEBUG - CLI version: aws-cli/2.32.11 Python/3.13.9 Darwin/25.1.0 exe/arm64
+2025-12-10 02:25:36,646 - MainThread - awscli.clidriver - DEBUG - Arguments entered to CLI: ['ec2', 'describe-vpcs', '--profile', 'master-programmatic-admin', '--debug']
+2025-12-10 02:25:36,694 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <function add_s3 at 0x10c52ade0>
+2025-12-10 02:25:36,694 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <function add_ddb at 0x10c272de0>
+2025-12-10 02:25:36,694 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <bound method BasicCommand.add_command of <class 'awscli.customizations.configure.configure.ConfigureCommand'>>
+2025-12-10 02:25:36,694 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <function change_name at 0x10c1d20c0>
+2025-12-10 02:25:36,694 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <function change_name at 0x10c1d3060>
+2025-12-10 02:25:36,694 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <function add_history_commands at 0x10c3cccc0>
+2025-12-10 02:25:36,694 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <bound method BasicCommand.add_command of <class 'awscli.customizations.devcommands.CLIDevCommand'>>
+2025-12-10 02:25:36,694 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <bound method BasicCommand.add_command of <class 'awscli.customizations.login.login.LoginCommand'>>
+2025-12-10 02:25:36,694 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <bound method BasicCommand.add_command of <class 'awscli.customizations.login.logout.LogoutCommand'>>
+2025-12-10 02:25:36,694 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <function add_waiters at 0x10c53b560>
+2025-12-10 02:25:36,694 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <bound method AliasSubCommandInjector.on_building_command_table of <awscli.alias.AliasSubCommandInjector object at 0x10c4db8c0>>
+2025-12-10 02:25:36,695 - MainThread - botocore.loaders - DEBUG - Loading JSON file: /usr/local/aws-cli/awscli/data/cli.json
+2025-12-10 02:25:36,696 - MainThread - botocore.hooks - DEBUG - Event top-level-args-parsed: calling handler <function resolve_types at 0x10c3ac400>
+2025-12-10 02:25:36,696 - MainThread - botocore.hooks - DEBUG - Event top-level-args-parsed: calling handler <function no_sign_request at 0x10c3ac720>
+2025-12-10 02:25:36,696 - MainThread - botocore.hooks - DEBUG - Event top-level-args-parsed: calling handler <function resolve_verify_ssl at 0x10c3ac680>
+2025-12-10 02:25:36,696 - MainThread - botocore.hooks - DEBUG - Event top-level-args-parsed: calling handler <function resolve_cli_read_timeout at 0x10c3ac860>
+2025-12-10 02:25:36,696 - MainThread - botocore.hooks - DEBUG - Event top-level-args-parsed: calling handler <function resolve_cli_connect_timeout at 0x10c3ac7c0>
+2025-12-10 02:25:36,696 - MainThread - botocore.hooks - DEBUG - Event top-level-args-parsed: calling handler <built-in method update of dict object at 0x10c5ce3c0>
+2025-12-10 02:25:36,696 - MainThread - botocore.session - DEBUG - Setting config variable for profile to 'master-programmatic-admin'
+2025-12-10 02:25:36,697 - MainThread - awscli.clidriver - DEBUG - CLI version: aws-cli/2.32.11 Python/3.13.9 Darwin/25.1.0 exe/arm64
+2025-12-10 02:25:36,697 - MainThread - awscli.clidriver - DEBUG - Arguments entered to CLI: ['ec2', 'describe-vpcs', '--profile', 'master-programmatic-admin', '--debug']
+2025-12-10 02:25:36,697 - MainThread - botocore.hooks - DEBUG - Event session-initialized: calling handler <function add_timestamp_parser at 0x10c53a160>
+2025-12-10 02:25:36,697 - MainThread - botocore.hooks - DEBUG - Event session-initialized: calling handler <function register_uri_param_handler at 0x10af46660>
+2025-12-10 02:25:36,697 - MainThread - botocore.hooks - DEBUG - Event session-initialized: calling handler <function add_binary_formatter at 0x10c048d60>
+2025-12-10 02:25:36,697 - MainThread - botocore.hooks - DEBUG - Event session-initialized: calling handler <function no_pager_handler at 0x10bfd6e80>
+2025-12-10 02:25:36,697 - MainThread - botocore.hooks - DEBUG - Event session-initialized: calling handler <function inject_assume_role_provider_cache at 0x10c0482c0>
+2025-12-10 02:25:36,700 - MainThread - botocore.utils - DEBUG - IMDS ENDPOINT: http://169.254.169.254/
+2025-12-10 02:25:36,707 - MainThread - botocore.credentials - DEBUG - Skipping environment variable credential check because profile name was explicitly set.
+2025-12-10 02:25:36,707 - MainThread - botocore.hooks - DEBUG - Event session-initialized: calling handler <function attach_history_handler at 0x10c3af560>
+2025-12-10 02:25:36,707 - MainThread - botocore.hooks - DEBUG - Event session-initialized: calling handler <function inject_json_file_cache at 0x10c2654e0>
+2025-12-10 02:25:36,739 - MainThread - botocore.loaders - DEBUG - Loading JSON file: /usr/local/aws-cli/awscli/botocore/data/ec2/2016-11-15/service-2.json
+2025-12-10 02:25:36,806 - MainThread - botocore.hooks - DEBUG - Event building-command-table.ec2: calling handler functools.partial(<function _remove_commands at 0x10c47be20>, commands_to_remove=['import-instance', 'import-volume'])
+2025-12-10 02:25:36,806 - MainThread - awscli.customizations.removals - DEBUG - Removing operation: import-instance
+2025-12-10 02:25:36,806 - MainThread - awscli.customizations.removals - DEBUG - Removing operation: import-volume
+2025-12-10 02:25:36,806 - MainThread - botocore.hooks - DEBUG - Event building-command-table.ec2: calling handler <function add_waiters at 0x10c53b560>
+2025-12-10 02:25:36,839 - MainThread - botocore.loaders - DEBUG - Loading JSON file: /usr/local/aws-cli/awscli/botocore/data/ec2/2016-11-15/waiters-2.json
+2025-12-10 02:25:36,840 - MainThread - botocore.hooks - DEBUG - Event building-command-table.ec2: calling handler <bound method AliasSubCommandInjector.on_building_command_table of <awscli.alias.AliasSubCommandInjector object at 0x10c4db8c0>>
+2025-12-10 02:25:36,841 - MainThread - awscli.clidriver - DEBUG - OrderedDict({'filters': <awscli.arguments.ListArgument object at 0x1110bb620>, 'vpc-ids': <awscli.arguments.ListArgument object at 0x1117ac690>, 'next-token': <awscli.arguments.CLIArgument object at 0x1110bb770>, 'max-results': <awscli.arguments.CLIArgument object at 0x1117ac7d0>, 'dry-run': <awscli.arguments.BooleanArgument object at 0x1110bb8c0>, 'no-dry-run': <awscli.arguments.BooleanArgument object at 0x1117ac910>})
+2025-12-10 02:25:36,841 - MainThread - botocore.hooks - DEBUG - Event building-argument-table.ec2.describe-vpcs: calling handler <function add_streaming_output_arg at 0x10c539800>
+2025-12-10 02:25:36,841 - MainThread - botocore.hooks - DEBUG - Event building-argument-table.ec2.describe-vpcs: calling handler <function rename_arg.<locals>._rename_arg at 0x10c59e480>
+2025-12-10 02:25:36,841 - MainThread - botocore.hooks - DEBUG - Event building-argument-table.ec2.describe-vpcs: calling handler <function rename_arg.<locals>._rename_arg at 0x10c59e520>
+2025-12-10 02:25:36,841 - MainThread - botocore.hooks - DEBUG - Event building-argument-table.ec2.describe-vpcs: calling handler functools.partial(<function pull_up_bool at 0x10c53a520>, event_handler=<botocore.hooks.HierarchicalEmitter object at 0x10bfecec0>)
+2025-12-10 02:25:36,841 - MainThread - botocore.hooks - DEBUG - Event building-argument-table.ec2.describe-vpcs: calling handler <function add_cli_input_json at 0x10c049620>
+2025-12-10 02:25:36,841 - MainThread - botocore.hooks - DEBUG - Event building-argument-table.ec2.describe-vpcs: calling handler <function add_cli_input_yaml at 0x10c04a3e0>
+2025-12-10 02:25:36,841 - MainThread - botocore.hooks - DEBUG - Event building-argument-table.ec2.describe-vpcs: calling handler <function unify_paging_params at 0x10c273600>
+2025-12-10 02:25:36,870 - MainThread - botocore.loaders - DEBUG - Loading JSON file: /usr/local/aws-cli/awscli/botocore/data/ec2/2016-11-15/paginators-1.json
+2025-12-10 02:25:36,871 - MainThread - botocore.loaders - DEBUG - Loading JSON file: /usr/local/aws-cli/awscli/botocore/data/ec2/2016-11-15/paginators-1.sdk-extras.json
+2025-12-10 02:25:36,871 - MainThread - awscli.customizations.paginate - DEBUG - Modifying paging parameters for operation: DescribeVpcs
+2025-12-10 02:25:36,871 - MainThread - botocore.hooks - DEBUG - Event building-argument-table.ec2.describe-vpcs: calling handler <function add_generate_skeleton at 0x10c392ca0>
+2025-12-10 02:25:36,871 - MainThread - botocore.hooks - DEBUG - Event before-building-argument-table-parser.ec2.describe-vpcs: calling handler <bound method OverrideRequiredArgsArgument.override_required_args of <awscli.customizations.cliinput.CliInputJSONArgument object at 0x1110bbb60>>
+2025-12-10 02:25:36,871 - MainThread - botocore.hooks - DEBUG - Event before-building-argument-table-parser.ec2.describe-vpcs: calling handler <bound method OverrideRequiredArgsArgument.override_required_args of <awscli.customizations.cliinput.CliInputYAMLArgument object at 0x1110bbcb0>>
+2025-12-10 02:25:36,871 - MainThread - botocore.hooks - DEBUG - Event before-building-argument-table-parser.ec2.describe-vpcs: calling handler <bound method GenerateCliSkeletonArgument.override_required_args of <awscli.customizations.generatecliskeleton.GenerateCliSkeletonArgument object at 0x1110bbe00>>
+2025-12-10 02:25:36,871 - MainThread - botocore.hooks - DEBUG - Event building-command-table.ec2_describe-vpcs: calling handler <function add_waiters at 0x10c53b560>
+2025-12-10 02:25:36,871 - MainThread - botocore.hooks - DEBUG - Event building-command-table.ec2_describe-vpcs: calling handler <bound method AliasSubCommandInjector.on_building_command_table of <awscli.alias.AliasSubCommandInjector object at 0x10c4db8c0>>
+2025-12-10 02:25:36,872 - MainThread - botocore.hooks - DEBUG - Event operation-args-parsed.ec2.describe-vpcs: calling handler functools.partial(<function validate_boolean_mutex_groups at 0x10c53a5c0>, boolean_pairs=[])
+2025-12-10 02:25:36,872 - MainThread - botocore.hooks - DEBUG - Event operation-args-parsed.ec2.describe-vpcs: calling handler functools.partial(<function check_should_enable_pagination at 0x10c273740>, ['next-token', 'max-results'], {}, OrderedDict({'filters': <awscli.arguments.ListArgument object at 0x1110bb620>, 'vpc-ids': <awscli.arguments.ListArgument object at 0x1117ac690>, 'next-token': <awscli.arguments.CLIArgument object at 0x1110bb770>, 'max-results': <awscli.arguments.CLIArgument object at 0x1117ac7d0>, 'dry-run': <awscli.arguments.BooleanArgument object at 0x1110bb8c0>, 'no-dry-run': <awscli.arguments.BooleanArgument object at 0x1117ac910>, 'cli-input-json': <awscli.customizations.cliinput.CliInputJSONArgument object at 0x1110bbb60>, 'cli-input-yaml': <awscli.customizations.cliinput.CliInputYAMLArgument object at 0x1110bbcb0>, 'starting-token': <awscli.customizations.paginate.PageArgument object at 0x1117d0050>, 'page-size': <awscli.customizations.paginate.PageArgument object at 0x1117ace10>, 'max-items': <awscli.customizations.paginate.PageArgument object at 0x1117ad090>, 'generate-cli-skeleton': <awscli.customizations.generatecliskeleton.GenerateCliSkeletonArgument object at 0x1110bbe00>}))
+2025-12-10 02:25:36,872 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.ec2.describe-vpcs.filters: calling handler <awscli.paramfile.URIArgumentHandler object at 0x10c5dc440>
+2025-12-10 02:25:36,872 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.ec2.describe-vpcs.vpc-ids: calling handler <awscli.paramfile.URIArgumentHandler object at 0x10c5dc440>
+2025-12-10 02:25:36,872 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.ec2.describe-vpcs.next-token: calling handler <awscli.paramfile.URIArgumentHandler object at 0x10c5dc440>
+2025-12-10 02:25:36,872 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.ec2.describe-vpcs.max-results: calling handler <awscli.paramfile.URIArgumentHandler object at 0x10c5dc440>
+2025-12-10 02:25:36,872 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.ec2.describe-vpcs.dry-run: calling handler <awscli.paramfile.URIArgumentHandler object at 0x10c5dc440>
+2025-12-10 02:25:36,872 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.ec2.describe-vpcs.cli-input-json: calling handler <awscli.paramfile.URIArgumentHandler object at 0x10c5dc440>
+2025-12-10 02:25:36,872 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.ec2.describe-vpcs.cli-input-yaml: calling handler <awscli.paramfile.URIArgumentHandler object at 0x10c5dc440>
+2025-12-10 02:25:36,872 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.ec2.describe-vpcs.starting-token: calling handler <awscli.paramfile.URIArgumentHandler object at 0x10c5dc440>
+2025-12-10 02:25:36,872 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.ec2.describe-vpcs.page-size: calling handler <awscli.paramfile.URIArgumentHandler object at 0x10c5dc440>
+2025-12-10 02:25:36,872 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.ec2.describe-vpcs.max-items: calling handler <awscli.paramfile.URIArgumentHandler object at 0x10c5dc440>
+2025-12-10 02:25:36,872 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.ec2.describe-vpcs.generate-cli-skeleton: calling handler <awscli.paramfile.URIArgumentHandler object at 0x10c5dc440>
+2025-12-10 02:25:36,872 - MainThread - botocore.hooks - DEBUG - Event calling-command.ec2.describe-vpcs: calling handler <bound method CliInputArgument.add_to_call_parameters of <awscli.customizations.cliinput.CliInputJSONArgument object at 0x1110bbb60>>
+2025-12-10 02:25:36,872 - MainThread - botocore.hooks - DEBUG - Event calling-command.ec2.describe-vpcs: calling handler <bound method CliInputArgument.add_to_call_parameters of <awscli.customizations.cliinput.CliInputYAMLArgument object at 0x1110bbcb0>>
+2025-12-10 02:25:36,872 - MainThread - botocore.hooks - DEBUG - Event calling-command.ec2.describe-vpcs: calling handler <bound method GenerateCliSkeletonArgument.generate_skeleton of <awscli.customizations.generatecliskeleton.GenerateCliSkeletonArgument object at 0x1110bbe00>>
+2025-12-10 02:25:36,872 - MainThread - botocore.hooks - DEBUG - Event calling-command.ec2.describe-vpcs: calling handler functools.partial(<function check_should_enable_pagination_call_parameters at 0x10c273ba0>, ['NextToken', 'MaxResults'])
+2025-12-10 02:25:36,873 - MainThread - botocore.credentials - DEBUG - Looking for credentials via: assume-role
+2025-12-10 02:25:36,873 - MainThread - botocore.credentials - DEBUG - Looking for credentials via: assume-role-with-web-identity
+2025-12-10 02:25:36,873 - MainThread - botocore.credentials - DEBUG - Looking for credentials via: sso
+2025-12-10 02:25:36,873 - MainThread - botocore.credentials - DEBUG - Looking for credentials via: shared-credentials-file
+2025-12-10 02:25:36,873 - MainThread - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-12-10 02:25:36,874 - MainThread - botocore.loaders - DEBUG - Loading JSON file: /usr/local/aws-cli/awscli/botocore/data/endpoints.json
+2025-12-10 02:25:36,887 - MainThread - botocore.hooks - DEBUG - Event choose-service-name: calling handler <function handle_service_name_alias at 0x10ae239c0>
+2025-12-10 02:25:36,917 - MainThread - botocore.loaders - DEBUG - Loading JSON file: /usr/local/aws-cli/awscli/botocore/data/ec2/2016-11-15/endpoint-rule-set-1.json
+2025-12-10 02:25:36,917 - MainThread - botocore.loaders - DEBUG - Loading JSON file: /usr/local/aws-cli/awscli/botocore/data/partitions.json
+2025-12-10 02:25:36,923 - MainThread - botocore.hooks - DEBUG - Event creating-client-class.ec2: calling handler <function add_generate_presigned_url at 0x10ad7aac0>
+2025-12-10 02:25:36,923 - MainThread - botocore.configprovider - DEBUG - Looking for endpoint for ec2 via: environment_service
+2025-12-10 02:25:36,923 - MainThread - botocore.configprovider - DEBUG - Looking for endpoint for ec2 via: environment_global
+2025-12-10 02:25:36,923 - MainThread - botocore.configprovider - DEBUG - Looking for endpoint for ec2 via: config_service
+2025-12-10 02:25:36,923 - MainThread - botocore.configprovider - DEBUG - Looking for endpoint for ec2 via: config_global
+2025-12-10 02:25:36,923 - MainThread - botocore.configprovider - DEBUG - No configured endpoint found.
+2025-12-10 02:25:36,925 - MainThread - botocore.endpoint - DEBUG - Setting ec2 timeout as (60, 60)
+2025-12-10 02:25:36,926 - MainThread - botocore.hooks - DEBUG - Event provide-client-params.ec2.DescribeVpcs: calling handler <function base64_decode_input_blobs at 0x10c048e00>
+2025-12-10 02:25:36,927 - MainThread - botocore.hooks - DEBUG - Event before-parameter-build.ec2.DescribeVpcs: calling handler <bound method ParameterAlias.alias_parameter_in_call of <botocore.handlers.ParameterAlias object at 0x10ae4c1a0>>
+2025-12-10 02:25:36,927 - MainThread - botocore.hooks - DEBUG - Event before-parameter-build.ec2.DescribeVpcs: calling handler <function generate_idempotent_uuid at 0x10ae23d80>
+2025-12-10 02:25:36,927 - MainThread - botocore.hooks - DEBUG - Event before-parameter-build.ec2.DescribeVpcs: calling handler <function _handle_request_validation_mode_member at 0x10ae4a7a0>
+2025-12-10 02:25:36,927 - MainThread - botocore.regions - DEBUG - Calling endpoint provider with parameters: {'Region': 'ap-southeast-1', 'UseDualStack': False, 'UseFIPS': False}
+2025-12-10 02:25:36,927 - MainThread - botocore.regions - DEBUG - Endpoint provider result: https://ec2.ap-southeast-1.amazonaws.com
+2025-12-10 02:25:36,927 - MainThread - botocore.hooks - DEBUG - Event before-call.ec2.DescribeVpcs: calling handler <function inject_api_version_header_if_needed at 0x10ae498a0>
+2025-12-10 02:25:36,927 - MainThread - botocore.endpoint - DEBUG - Making request for OperationModel(name=DescribeVpcs) with params: {'url_path': '/', 'query_string': '', 'method': 'POST', 'headers': {'Content-Type': 'application/x-www-form-urlencoded; charset=utf-8', 'User-Agent': 'aws-cli/2.32.11 md/awscrt#0.29.1 ua/2.1 os/macos#25.1.0 md/arch#arm64 lang/python#3.13.9 md/pyimpl#CPython m/C,b,n,Z,E cfg/retry-mode#standard md/installer#exe md/prompt#off md/command#ec2.describe-vpcs'}, 'body': {'Action': 'DescribeVpcs', 'Version': '2016-11-15'}, 'url': 'https://ec2.ap-southeast-1.amazonaws.com/', 'context': {'client_region': 'ap-southeast-1', 'client_config': <botocore.config.Config object at 0x1117ad950>, 'has_streaming_input': False, 'auth_type': None, 'unsigned_payload': None, 'auth_options': ['aws.auth#sigv4']}}
+2025-12-10 02:25:36,927 - MainThread - botocore.hooks - DEBUG - Event request-created.ec2.DescribeVpcs: calling handler <bound method RequestSigner.handler of <botocore.signers.RequestSigner object at 0x1117d0ec0>>
+2025-12-10 02:25:36,927 - MainThread - botocore.hooks - DEBUG - Event choose-signer.ec2.DescribeVpcs: calling handler <function set_operation_specific_signer at 0x10ae23ba0>
+2025-12-10 02:25:36,927 - MainThread - botocore.hooks - DEBUG - Event choose-signer.ec2.DescribeVpcs: calling handler <function _set_auth_scheme_preference_signer at 0x10ae4a840>
+2025-12-10 02:25:36,928 - MainThread - botocore.auth - DEBUG - Calculating signature using v4 auth.
+2025-12-10 02:25:36,928 - MainThread - botocore.auth - DEBUG - CanonicalRequest:
+POST
+/
+
+content-type:application/x-www-form-urlencoded; charset=utf-8
+host:ec2.ap-southeast-1.amazonaws.com
+x-amz-date:20251209T182536Z
+
+content-type;host;x-amz-date
+d821ac2c2958664a08eb0f0b183ebf80201e8a50da5d9e98eca9bc36ef648656
+2025-12-10 02:25:36,928 - MainThread - botocore.auth - DEBUG - StringToSign:
+AWS4-HMAC-SHA256
+20251209T182536Z
+20251209/ap-southeast-1/ec2/aws4_request
+790f84aedfbed833d5619fa31d21e9922e00848eaeb1daa5ac783bad44e41aba
+2025-12-10 02:25:36,928 - MainThread - botocore.auth - DEBUG - Signature:
+005dd118465e9585787ad09e22809e4af7b71a88677738902d0fb18200eabb56
+2025-12-10 02:25:36,928 - MainThread - botocore.hooks - DEBUG - Event request-created.ec2.DescribeVpcs: calling handler <bound method UserAgentString.rebuild_and_replace_user_agent_handler of <botocore.useragent.UserAgentString object at 0x1117aed50>>
+2025-12-10 02:25:36,928 - MainThread - botocore.endpoint - DEBUG - Sending http request: <AWSPreparedRequest stream_output=False, method=POST, url=https://ec2.ap-southeast-1.amazonaws.com/, headers={'Content-Type': b'application/x-www-form-urlencoded; charset=utf-8', 'User-Agent': b'aws-cli/2.32.11 md/awscrt#0.29.1 ua/2.1 os/macos#25.1.0 md/arch#arm64 lang/python#3.13.9 md/pyimpl#CPython m/C,b,n,Z,E cfg/retry-mode#standard md/installer#exe md/prompt#off md/command#ec2.describe-vpcs', 'X-Amz-Date': b'20251209T182536Z', 'Authorization': b'AWS4-HMAC-SHA256 Credential=AKIA6J6GJIS3G4AF43AY/20251209/ap-southeast-1/ec2/aws4_request, SignedHeaders=content-type;host;x-amz-date, Signature=005dd118465e9585787ad09e22809e4af7b71a88677738902d0fb18200eabb56', 'Content-Length': '38'}>
+2025-12-10 02:25:36,929 - MainThread - botocore.httpsession - DEBUG - Certificate path: /usr/local/aws-cli/awscli/botocore/cacert.pem
+2025-12-10 02:25:36,929 - MainThread - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): ec2.ap-southeast-1.amazonaws.com:443
+2025-12-10 02:25:37,198 - MainThread - urllib3.connectionpool - DEBUG - https://ec2.ap-southeast-1.amazonaws.com:443 "POST / HTTP/1.1" 403 None
+2025-12-10 02:25:37,198 - MainThread - botocore.parsers - DEBUG - Response headers: {'x-amzn-RequestId': '9a3d7a9b-1c66-4730-9204-792cad6dfd3d', 'Cache-Control': 'no-cache, no-store', 'Strict-Transport-Security': 'max-age=31536000; includeSubDomains', 'vary': 'accept-encoding', 'Content-Type': 'text/xml;charset=UTF-8', 'Transfer-Encoding': 'chunked', 'Date': 'Tue, 09 Dec 2025 18:25:37 GMT', 'Server': 'AmazonEC2'}
+2025-12-10 02:25:37,199 - MainThread - botocore.parsers - DEBUG - Response body:
+b'<?xml version="1.0" encoding="UTF-8"?>\n<Response><Errors><Error><Code>UnauthorizedOperation</Code><Message>You are not authorized to perform this operation. User: arn:aws:iam::983426483382:user/master-programmatic-admin is not authorized to perform: ec2:DescribeVpcs because no identity-based policy allows the ec2:DescribeVpcs action</Message></Error></Errors><RequestID>9a3d7a9b-1c66-4730-9204-792cad6dfd3d</RequestID></Response>'
+2025-12-10 02:25:37,207 - MainThread - botocore.hooks - DEBUG - Event needs-retry.ec2.DescribeVpcs: calling handler <bound method RetryHandler.needs_retry of <botocore.retries.standard.RetryHandler object at 0x1117d3620>>
+2025-12-10 02:25:37,207 - MainThread - botocore.retries.standard - DEBUG - Not retrying request.
+2025-12-10 02:25:37,207 - MainThread - botocore.hooks - DEBUG - Event after-call.ec2.DescribeVpcs: calling handler <bound method RetryQuotaChecker.release_retry_quota of <botocore.retries.standard.RetryQuotaChecker object at 0x1117d2510>>
+2025-12-10 02:25:37,207 - MainThread - awscli.clidriver - DEBUG - Exception caught in main()
+Traceback (most recent call last):
+  File "awscli/clidriver.py", line 530, in main
+  File "awscli/clidriver.py", line 667, in __call__
+  File "awscli/clidriver.py", line 881, in __call__
+  File "awscli/clidriver.py", line 1020, in invoke
+  File "awscli/clidriver.py", line 1043, in _display_response
+  File "awscli/formatter.py", line 76, in __call__
+  File "awscli/botocore/paginate.py", line 483, in build_full_result
+  File "awscli/botocore/paginate.py", line 267, in __iter__
+  File "awscli/botocore/context.py", line 124, in wrapper
+  File "awscli/botocore/paginate.py", line 356, in _make_request
+  File "awscli/botocore/client.py", line 438, in _api_call
+  File "awscli/botocore/context.py", line 124, in wrapper
+  File "awscli/botocore/client.py", line 907, in _make_api_call
+botocore.exceptions.ClientError: An error occurred (UnauthorizedOperation) when calling the DescribeVpcs operation: You are not authorized to perform this operation. User: arn:aws:iam::983426483382:user/master-programmatic-admin is not authorized to perform: ec2:DescribeVpcs because no identity-based policy allows the ec2:DescribeVpcs action
+
+An error occurred (UnauthorizedOperation) when calling the DescribeVpcs operation: You are not authorized to perform this operation. User: arn:aws:iam::983426483382:user/master-programmatic-admin is not authorized to perform: ec2:DescribeVpcs because no identity-based policy allows the ec2:DescribeVpcs action

@@ -1,0 +1,9 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Resources:
+  publicInstance2: # Logical ID
+    Type: AWS::EC2::Instance  # Resource Type must be exactly the same with AWS documentation
+    Properties:
+      ImageId: 'ami-0827b3068f1548bf6' # Ubuntu Server 22.04 LTS
+      InstanceType: 't3.micro' # Free tier eligible
+      KeyName: 'gritworks-nonprod-sg' # Key pair name
+      AvailabilityZone: 'ap-southeast-1b' # Singapore AZ

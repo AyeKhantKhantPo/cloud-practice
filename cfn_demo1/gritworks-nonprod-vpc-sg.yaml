@@ -1,0 +1,185 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: "Gritworks Non-Production VPC with IGW"
+Resources:
+  gritworksNonprodVPC:
+    Type: AWS::EC2::VPC
+    Properties:
+      CidrBlock: "192.168.0.0/16"
+      EnableDnsHostnames: true
+      EnableDnsSupport: true
+      InstanceTenancy: "default"
+      Tags:
+        - Key: Name
+          Value: "gritworks-nonprod-vpc"
+  publicSubnet1: # publicSubnet1
+    Type: AWS::EC2::Subnet
+    Properties:
+      AvailabilityZone: "ap-southeast-1a"
+      CidrBlock: "192.168.1.0/24"
+      MapPublicIpOnLaunch: true
+      Tags:
+        - Key: Name
+          Value: "public-subnet-1"
+      VpcId: !Ref gritworksNonprodVPC
+  publicSubnet2: # publicSubnet2
+    Type: AWS::EC2::Subnet
+    Properties:
+      AvailabilityZone: "ap-southeast-1b"
+      CidrBlock: "192.168.2.0/24"
+      MapPublicIpOnLaunch: false
+      Tags:
+      - Key: Name
+        Value: "public-subnet-2"
+      VpcId: !Ref gritworksNonprodVPC
+  publicSubnet3: # publicSubnet3
+    Type: AWS::EC2::Subnet
+    Properties:
+      AvailabilityZone: "ap-southeast-1c"
+      CidrBlock: "192.168.3.0/24"
+      MapPublicIpOnLaunch: false
+      Tags:
+      - Key: Name
+        Value: "public-subnet-3"
+      VpcId: !Ref gritworksNonprodVPC
+  gritworksNonprodIGW:
+    Type: AWS::EC2::InternetGateway
+    Properties:
+      Tags: 
+        - Key: Name
+          Value: "gritworks-nonprod-IGW"
+  attachVPCAndIGW:
+    Type: AWS::EC2::VPCGatewayAttachment
+    Properties:
+      InternetGatewayId: !Ref gritworksNonprodIGW
+      VpcId: !Ref gritworksNonprodVPC
+  defaultRouteToIGW:
+    Type: AWS::EC2::Route
+    Properties:
+      DestinationCidrBlock: "0.0.0.0/0"
+      GatewayId: !Ref gritworksNonprodIGW
+      RouteTableId: 'rtb-042543e13aab2799a' # We cannot reference a route table already created outside this template
+  privateSubnet1: # privateSubnet1
+    Type: AWS::EC2::Subnet
+    Properties:
+      AvailabilityZone: "ap-southeast-1a"
+      CidrBlock: "192.168.4.0/24"
+      MapPublicIpOnLaunch: false
+      Tags:
+      - Key: Name
+        Value: "private-subnet-1"
+      - Key: Region
+        Value: "Singapore"
+      - Key: Environment
+        Value: "Non-Production"
+      VpcId: !Ref gritworksNonprodVPC # REQUIRED: ID of the VPC
+  routeTableforPrivateSubnet1: # routeTableforPrivateSubnet1
+    Type: AWS::EC2::RouteTable
+    Properties:
+      Tags: 
+        - Key: Name
+          Value: "Route Table for Private Subnet 1"
+        - Key: Region
+          Value: "Singapore"
+        - Key: Environment
+          Value: "Non-Production"
+      VpcId: !Ref gritworksNonprodVPC # REQUIRED: ID of the VPC
+  privateSubnet1RTAssociation: # Association between privateSubnet1 and routeTableforPrivateSubnet1
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref privateSubnet1
+      RouteTableId: !Ref routeTableforPrivateSubnet1
+  privateSubnet2: # privateSubnet2
+    Type: AWS::EC2::Subnet
+    Properties:
+      AvailabilityZone: "ap-southeast-1b"
+      CidrBlock: "192.168.5.0/24"
+      MapPublicIpOnLaunch: false
+      Tags:
+      - Key: Name
+        Value: "private-subnet-2"
+      - Key: Region
+        Value: "Singapore"
+      - Key: Environment
+        Value: "Non-Production"
+      VpcId: !Ref gritworksNonprodVPC # REQUIRED: ID of the VPC
+  routeTableforPrivateSubnet2: # routeTableforPrivateSubnet2
+    Type: AWS::EC2::RouteTable
+    Properties:
+      Tags: 
+        - Key: Name
+          Value: "Route Table for Private Subnet 2"
+        - Key: Region
+          Value: "Singapore"
+        - Key: Environment
+          Value: "Non-Production"
+      VpcId: !Ref gritworksNonprodVPC # REQUIRED: ID of the VPC
+  privateSubnet2RTAssociation: # Association between privateSubnet2 and routeTableforPrivateSubnet2
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref privateSubnet2
+      RouteTableId: !Ref routeTableforPrivateSubnet2
+  privateSubnet3: # privateSubnet3
+    Type: AWS::EC2::Subnet
+    Properties:
+      AvailabilityZone: "ap-southeast-1c"
+      CidrBlock: "192.168.6.0/24"
+      MapPublicIpOnLaunch: false
+      Tags:
+      - Key: Name
+        Value: "private-subnet-3"
+      - Key: Region
+        Value: "Singapore"
+      - Key: Environment
+        Value: "Non-Production"
+      VpcId: !Ref gritworksNonprodVPC # REQUIRED: ID of the VPC
+  routeTableforPrivateSubnet3: # routeTableforPrivateSubnet3
+    Type: AWS::EC2::RouteTable
+    Properties:
+      Tags: 
+        - Key: Name
+          Value: "Route Table for Private Subnet 3"
+        - Key: Region
+          Value: "Singapore"
+        - Key: Environment
+          Value: "Non-Production"
+      VpcId: !Ref gritworksNonprodVPC # REQUIRED: ID of the VPC
+  privateSubnet3RTAssociation: # Association between privateSubnet3 and routeTableforPrivateSubnet3
+    Type: AWS::EC2::SubnetRouteTableAssociation
+    Properties:
+      SubnetId: !Ref privateSubnet3
+      RouteTableId: !Ref routeTableforPrivateSubnet3
+  natGatewayEIP1: # only required for public NAT Gateway
+    Type: AWS::EC2::EIP
+    Properties:
+      Domain: vpc
+      Tags:
+        - Key: Name
+          Value: "NAT Gateway EIP 1"
+  natGateway: # only required for public NAT Gateway
+    Type: AWS::EC2::NatGateway
+    Properties:
+      AllocationId: !GetAtt natGatewayEIP1.AllocationId
+      # AllocationId: Fn::GetAtt: [ natGatewayEIP1, AllocationId ]
+      ConnectivityType: public
+      SubnetId: !Ref publicSubnet1
+      Tags:
+        - Key: Name
+          Value: "public-natgateway1"
+  privateSubnet1RouteToNATGW:
+      Type: AWS::EC2::Route
+      Properties:
+        DestinationCidrBlock: "0.0.0.0/0"
+        NatGatewayId: !Ref natGateway
+        RouteTableId: !Ref routeTableforPrivateSubnet1
+  privateSubnet2RouteToNATGW:
+      Type: AWS::EC2::Route
+      Properties:
+        DestinationCidrBlock: "0.0.0.0/0"
+        NatGatewayId: !Ref natGateway
+        RouteTableId: !Ref routeTableforPrivateSubnet2
+  privateSubnet3RouteToNATGW:
+      Type: AWS::EC2::Route
+      Properties:
+        DestinationCidrBlock: "0.0.0.0/0"
+        NatGatewayId: !Ref natGateway
+        RouteTableId: !Ref routeTableforPrivateSubnet3

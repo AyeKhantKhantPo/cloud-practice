@@ -1,0 +1,144 @@
+aws iam list-users --profile master-programmatic-admin-role --debug
+2025-12-12 02:00:22,439 - MainThread - awscli.clidriver - DEBUG - CLI version: aws-cli/2.32.11 Python/3.13.9 Darwin/25.1.0 exe/arm64
+2025-12-12 02:00:22,440 - MainThread - awscli.clidriver - DEBUG - Arguments entered to CLI: ['iam', 'list-users', '--profile', 'master-programmatic-admin-role', '--debug']
+2025-12-12 02:00:22,496 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <function add_s3 at 0x108c7ee80>
+2025-12-12 02:00:22,496 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <function add_ddb at 0x1089cae80>
+2025-12-12 02:00:22,496 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <bound method BasicCommand.add_command of <class 'awscli.customizations.configure.configure.ConfigureCommand'>>
+2025-12-12 02:00:22,496 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <function change_name at 0x108926160>
+2025-12-12 02:00:22,496 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <function change_name at 0x108927100>
+2025-12-12 02:00:22,496 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <function add_history_commands at 0x108b20d60>
+2025-12-12 02:00:22,496 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <bound method BasicCommand.add_command of <class 'awscli.customizations.devcommands.CLIDevCommand'>>
+2025-12-12 02:00:22,496 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <bound method BasicCommand.add_command of <class 'awscli.customizations.login.login.LoginCommand'>>
+2025-12-12 02:00:22,496 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <bound method BasicCommand.add_command of <class 'awscli.customizations.login.logout.LogoutCommand'>>
+2025-12-12 02:00:22,496 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <function add_waiters at 0x108c8f600>
+2025-12-12 02:00:22,496 - MainThread - botocore.hooks - DEBUG - Event building-command-table.main: calling handler <bound method AliasSubCommandInjector.on_building_command_table of <awscli.alias.AliasSubCommandInjector object at 0x108c2f8c0>>
+2025-12-12 02:00:22,496 - MainThread - botocore.loaders - DEBUG - Loading JSON file: /usr/local/aws-cli/awscli/data/cli.json
+2025-12-12 02:00:22,498 - MainThread - botocore.hooks - DEBUG - Event top-level-args-parsed: calling handler <function resolve_types at 0x108b004a0>
+2025-12-12 02:00:22,498 - MainThread - botocore.hooks - DEBUG - Event top-level-args-parsed: calling handler <function no_sign_request at 0x108b007c0>
+2025-12-12 02:00:22,498 - MainThread - botocore.hooks - DEBUG - Event top-level-args-parsed: calling handler <function resolve_verify_ssl at 0x108b00720>
+2025-12-12 02:00:22,498 - MainThread - botocore.hooks - DEBUG - Event top-level-args-parsed: calling handler <function resolve_cli_read_timeout at 0x108b00900>
+2025-12-12 02:00:22,498 - MainThread - botocore.hooks - DEBUG - Event top-level-args-parsed: calling handler <function resolve_cli_connect_timeout at 0x108b00860>
+2025-12-12 02:00:22,498 - MainThread - botocore.hooks - DEBUG - Event top-level-args-parsed: calling handler <built-in method update of dict object at 0x108d22080>
+2025-12-12 02:00:22,498 - MainThread - botocore.session - DEBUG - Setting config variable for profile to 'master-programmatic-admin-role'
+2025-12-12 02:00:22,498 - MainThread - awscli.clidriver - DEBUG - CLI version: aws-cli/2.32.11 Python/3.13.9 Darwin/25.1.0 exe/arm64
+2025-12-12 02:00:22,498 - MainThread - awscli.clidriver - DEBUG - Arguments entered to CLI: ['iam', 'list-users', '--profile', 'master-programmatic-admin-role', '--debug']
+2025-12-12 02:00:22,498 - MainThread - botocore.hooks - DEBUG - Event session-initialized: calling handler <function add_timestamp_parser at 0x108c8e200>
+2025-12-12 02:00:22,498 - MainThread - botocore.hooks - DEBUG - Event session-initialized: calling handler <function register_uri_param_handler at 0x107696660>
+2025-12-12 02:00:22,498 - MainThread - botocore.hooks - DEBUG - Event session-initialized: calling handler <function add_binary_formatter at 0x10879cea0>
+2025-12-12 02:00:22,498 - MainThread - botocore.hooks - DEBUG - Event session-initialized: calling handler <function no_pager_handler at 0x10872ae80>
+2025-12-12 02:00:22,498 - MainThread - botocore.hooks - DEBUG - Event session-initialized: calling handler <function inject_assume_role_provider_cache at 0x10879c400>
+2025-12-12 02:00:22,501 - MainThread - botocore.utils - DEBUG - IMDS ENDPOINT: http://169.254.169.254/
+2025-12-12 02:00:22,508 - MainThread - botocore.credentials - DEBUG - Skipping environment variable credential check because profile name was explicitly set.
+2025-12-12 02:00:22,509 - MainThread - botocore.hooks - DEBUG - Event session-initialized: calling handler <function attach_history_handler at 0x108b03600>
+2025-12-12 02:00:22,509 - MainThread - botocore.hooks - DEBUG - Event session-initialized: calling handler <function inject_json_file_cache at 0x1089b9580>
+2025-12-12 02:00:22,543 - MainThread - botocore.loaders - DEBUG - Loading JSON file: /usr/local/aws-cli/awscli/botocore/data/iam/2010-05-08/service-2.json
+2025-12-12 02:00:22,555 - MainThread - botocore.hooks - DEBUG - Event building-command-table.iam: calling handler <function _add_wizard_command at 0x108cf1760>
+2025-12-12 02:00:22,555 - MainThread - botocore.hooks - DEBUG - Event building-command-table.iam: calling handler <function add_waiters at 0x108c8f600>
+2025-12-12 02:00:22,583 - MainThread - botocore.loaders - DEBUG - Loading JSON file: /usr/local/aws-cli/awscli/botocore/data/iam/2010-05-08/waiters-2.json
+2025-12-12 02:00:22,583 - MainThread - botocore.hooks - DEBUG - Event building-command-table.iam: calling handler <bound method AliasSubCommandInjector.on_building_command_table of <awscli.alias.AliasSubCommandInjector object at 0x108c2f8c0>>
+2025-12-12 02:00:22,584 - MainThread - awscli.clidriver - DEBUG - OrderedDict({'path-prefix': <awscli.arguments.CLIArgument object at 0x108eefe00>, 'marker': <awscli.arguments.CLIArgument object at 0x108eaac10>, 'max-items': <awscli.arguments.CLIArgument object at 0x108eaad50>})
+2025-12-12 02:00:22,584 - MainThread - botocore.hooks - DEBUG - Event building-argument-table.iam.list-users: calling handler <function add_streaming_output_arg at 0x108c8d8a0>
+2025-12-12 02:00:22,584 - MainThread - botocore.hooks - DEBUG - Event building-argument-table.iam.list-users: calling handler <function add_cli_input_json at 0x10879d760>
+2025-12-12 02:00:22,584 - MainThread - botocore.hooks - DEBUG - Event building-argument-table.iam.list-users: calling handler <function add_cli_input_yaml at 0x10879e520>
+2025-12-12 02:00:22,584 - MainThread - botocore.hooks - DEBUG - Event building-argument-table.iam.list-users: calling handler <function unify_paging_params at 0x1089cb6a0>
+2025-12-12 02:00:22,612 - MainThread - botocore.loaders - DEBUG - Loading JSON file: /usr/local/aws-cli/awscli/botocore/data/iam/2010-05-08/paginators-1.json
+2025-12-12 02:00:22,612 - MainThread - awscli.customizations.paginate - DEBUG - Modifying paging parameters for operation: ListUsers
+2025-12-12 02:00:22,612 - MainThread - botocore.hooks - DEBUG - Event building-argument-table.iam.list-users: calling handler <function add_generate_skeleton at 0x108ae6d40>
+2025-12-12 02:00:22,612 - MainThread - botocore.hooks - DEBUG - Event before-building-argument-table-parser.iam.list-users: calling handler <bound method OverrideRequiredArgsArgument.override_required_args of <awscli.customizations.cliinput.CliInputJSONArgument object at 0x10d11c1a0>>
+2025-12-12 02:00:22,612 - MainThread - botocore.hooks - DEBUG - Event before-building-argument-table-parser.iam.list-users: calling handler <bound method OverrideRequiredArgsArgument.override_required_args of <awscli.customizations.cliinput.CliInputYAMLArgument object at 0x10d11c2f0>>
+2025-12-12 02:00:22,613 - MainThread - botocore.hooks - DEBUG - Event before-building-argument-table-parser.iam.list-users: calling handler <bound method GenerateCliSkeletonArgument.override_required_args of <awscli.customizations.generatecliskeleton.GenerateCliSkeletonArgument object at 0x10d11c440>>
+2025-12-12 02:00:22,613 - MainThread - botocore.hooks - DEBUG - Event building-command-table.iam_list-users: calling handler <function add_waiters at 0x108c8f600>
+2025-12-12 02:00:22,613 - MainThread - botocore.hooks - DEBUG - Event building-command-table.iam_list-users: calling handler <bound method AliasSubCommandInjector.on_building_command_table of <awscli.alias.AliasSubCommandInjector object at 0x108c2f8c0>>
+2025-12-12 02:00:22,613 - MainThread - botocore.hooks - DEBUG - Event operation-args-parsed.iam.list-users: calling handler functools.partial(<function check_should_enable_pagination at 0x1089cb7e0>, ['marker', 'max-items'], {'max-items': <awscli.arguments.CLIArgument object at 0x108eaad50>}, OrderedDict({'path-prefix': <awscli.arguments.CLIArgument object at 0x108eefe00>, 'marker': <awscli.arguments.CLIArgument object at 0x108eaac10>, 'max-items': <awscli.customizations.paginate.PageArgument object at 0x108eab250>, 'cli-input-json': <awscli.customizations.cliinput.CliInputJSONArgument object at 0x10d11c1a0>, 'cli-input-yaml': <awscli.customizations.cliinput.CliInputYAMLArgument object at 0x10d11c2f0>, 'starting-token': <awscli.customizations.paginate.PageArgument object at 0x10d11c590>, 'page-size': <awscli.customizations.paginate.PageArgument object at 0x108eaafd0>, 'generate-cli-skeleton': <awscli.customizations.generatecliskeleton.GenerateCliSkeletonArgument object at 0x10d11c440>}))
+2025-12-12 02:00:22,613 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.iam.list-users.path-prefix: calling handler <awscli.paramfile.URIArgumentHandler object at 0x108d30440>
+2025-12-12 02:00:22,613 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.iam.list-users.marker: calling handler <awscli.paramfile.URIArgumentHandler object at 0x108d30440>
+2025-12-12 02:00:22,613 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.iam.list-users.max-items: calling handler <awscli.paramfile.URIArgumentHandler object at 0x108d30440>
+2025-12-12 02:00:22,613 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.iam.list-users.cli-input-json: calling handler <awscli.paramfile.URIArgumentHandler object at 0x108d30440>
+2025-12-12 02:00:22,613 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.iam.list-users.cli-input-yaml: calling handler <awscli.paramfile.URIArgumentHandler object at 0x108d30440>
+2025-12-12 02:00:22,613 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.iam.list-users.starting-token: calling handler <awscli.paramfile.URIArgumentHandler object at 0x108d30440>
+2025-12-12 02:00:22,613 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.iam.list-users.page-size: calling handler <awscli.paramfile.URIArgumentHandler object at 0x108d30440>
+2025-12-12 02:00:22,613 - MainThread - botocore.hooks - DEBUG - Event load-cli-arg.iam.list-users.generate-cli-skeleton: calling handler <awscli.paramfile.URIArgumentHandler object at 0x108d30440>
+2025-12-12 02:00:22,613 - MainThread - botocore.hooks - DEBUG - Event calling-command.iam.list-users: calling handler <bound method CliInputArgument.add_to_call_parameters of <awscli.customizations.cliinput.CliInputJSONArgument object at 0x10d11c1a0>>
+2025-12-12 02:00:22,613 - MainThread - botocore.hooks - DEBUG - Event calling-command.iam.list-users: calling handler <bound method CliInputArgument.add_to_call_parameters of <awscli.customizations.cliinput.CliInputYAMLArgument object at 0x10d11c2f0>>
+2025-12-12 02:00:22,613 - MainThread - botocore.hooks - DEBUG - Event calling-command.iam.list-users: calling handler <bound method GenerateCliSkeletonArgument.generate_skeleton of <awscli.customizations.generatecliskeleton.GenerateCliSkeletonArgument object at 0x10d11c440>>
+2025-12-12 02:00:22,613 - MainThread - botocore.hooks - DEBUG - Event calling-command.iam.list-users: calling handler functools.partial(<function check_should_enable_pagination_call_parameters at 0x1089cbc40>, ['Marker', 'MaxItems'])
+2025-12-12 02:00:22,614 - MainThread - botocore.credentials - DEBUG - Looking for credentials via: assume-role
+2025-12-12 02:00:22,614 - MainThread - botocore.credentials - DEBUG - Looking for credentials via: assume-role-with-web-identity
+2025-12-12 02:00:22,614 - MainThread - botocore.credentials - DEBUG - Looking for credentials via: sso
+2025-12-12 02:00:22,614 - MainThread - botocore.credentials - DEBUG - Looking for credentials via: shared-credentials-file
+2025-12-12 02:00:22,614 - MainThread - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-12-12 02:00:22,615 - MainThread - botocore.loaders - DEBUG - Loading JSON file: /usr/local/aws-cli/awscli/botocore/data/endpoints.json
+2025-12-12 02:00:22,632 - MainThread - botocore.hooks - DEBUG - Event choose-service-name: calling handler <function handle_service_name_alias at 0x1075779c0>
+2025-12-12 02:00:22,660 - MainThread - botocore.loaders - DEBUG - Loading JSON file: /usr/local/aws-cli/awscli/botocore/data/iam/2010-05-08/endpoint-rule-set-1.json
+2025-12-12 02:00:22,661 - MainThread - botocore.loaders - DEBUG - Loading JSON file: /usr/local/aws-cli/awscli/botocore/data/partitions.json
+2025-12-12 02:00:22,663 - MainThread - botocore.hooks - DEBUG - Event creating-client-class.iam: calling handler <function add_generate_presigned_url at 0x1074ceac0>
+2025-12-12 02:00:22,663 - MainThread - botocore.configprovider - DEBUG - Looking for endpoint for iam via: environment_service
+2025-12-12 02:00:22,663 - MainThread - botocore.configprovider - DEBUG - Looking for endpoint for iam via: environment_global
+2025-12-12 02:00:22,663 - MainThread - botocore.configprovider - DEBUG - Looking for endpoint for iam via: config_service
+2025-12-12 02:00:22,663 - MainThread - botocore.configprovider - DEBUG - Looking for endpoint for iam via: config_global
+2025-12-12 02:00:22,663 - MainThread - botocore.configprovider - DEBUG - No configured endpoint found.
+2025-12-12 02:00:22,663 - MainThread - botocore.regions - DEBUG - Using partition endpoint for iam, ap-southeast-1: aws-global
+2025-12-12 02:00:22,665 - MainThread - botocore.endpoint - DEBUG - Setting iam timeout as (60, 60)
+2025-12-12 02:00:22,666 - MainThread - botocore.hooks - DEBUG - Event provide-client-params.iam.ListUsers: calling handler <function base64_decode_input_blobs at 0x10879cf40>
+2025-12-12 02:00:22,666 - MainThread - botocore.hooks - DEBUG - Event before-parameter-build.iam.ListUsers: calling handler <function generate_idempotent_uuid at 0x107577d80>
+2025-12-12 02:00:22,666 - MainThread - botocore.hooks - DEBUG - Event before-parameter-build.iam.ListUsers: calling handler <function _handle_request_validation_mode_member at 0x10759e7a0>
+2025-12-12 02:00:22,666 - MainThread - botocore.regions - DEBUG - Calling endpoint provider with parameters: {'UseDualStack': False, 'UseFIPS': False, 'Region': 'ap-southeast-1'}
+2025-12-12 02:00:22,666 - MainThread - botocore.regions - DEBUG - Endpoint provider result: https://iam.amazonaws.com
+2025-12-12 02:00:22,666 - MainThread - botocore.regions - DEBUG - Selecting from endpoint provider's list of auth schemes: "sigv4". User selected auth scheme is: "None"
+2025-12-12 02:00:22,666 - MainThread - botocore.regions - DEBUG - Selected auth type "v4" as "v4" with signing context params: {'region': 'us-east-1'}
+2025-12-12 02:00:22,666 - MainThread - botocore.hooks - DEBUG - Event before-call.iam.ListUsers: calling handler <function inject_api_version_header_if_needed at 0x10759d8a0>
+2025-12-12 02:00:22,666 - MainThread - botocore.endpoint - DEBUG - Making request for OperationModel(name=ListUsers) with params: {'url_path': '/', 'query_string': '', 'method': 'POST', 'headers': {'Content-Type': 'application/x-www-form-urlencoded; charset=utf-8', 'User-Agent': 'aws-cli/2.32.11 md/awscrt#0.29.1 ua/2.1 os/macos#25.1.0 md/arch#arm64 lang/python#3.13.9 md/pyimpl#CPython m/Z,b,o,n,E,i,C cfg/retry-mode#standard md/installer#exe sid/318040868f55 md/prompt#off md/command#iam.list-users'}, 'body': {'Action': 'ListUsers', 'Version': '2010-05-08'}, 'url': 'https://iam.amazonaws.com/', 'context': {'client_region': 'aws-global', 'client_config': <botocore.config.Config object at 0x108eabb10>, 'has_streaming_input': False, 'auth_type': 'v4', 'unsigned_payload': None, 'auth_options': ['aws.auth#sigv4'], 'signing': {'region': 'us-east-1'}, 'endpoint_properties': {'authSchemes': [{'name': 'sigv4', 'signingRegion': 'us-east-1'}]}}}
+2025-12-12 02:00:22,667 - MainThread - botocore.hooks - DEBUG - Event request-created.iam.ListUsers: calling handler <bound method RequestSigner.handler of <botocore.signers.RequestSigner object at 0x10d11d6a0>>
+2025-12-12 02:00:22,667 - MainThread - botocore.hooks - DEBUG - Event choose-signer.iam.ListUsers: calling handler <function set_operation_specific_signer at 0x107577ba0>
+2025-12-12 02:00:22,668 - MainThread - botocore.credentials - DEBUG - Credentials for role retrieved from cache.
+2025-12-12 02:00:22,668 - MainThread - botocore.credentials - DEBUG - Retrieved credentials will expire at: 2025-12-11 18:21:01+00:00
+2025-12-12 02:00:22,669 - MainThread - botocore.auth - DEBUG - Calculating signature using v4 auth.
+2025-12-12 02:00:22,669 - MainThread - botocore.auth - DEBUG - CanonicalRequest:
+POST
+/
+
+content-type:application/x-www-form-urlencoded; charset=utf-8
+host:iam.amazonaws.com
+x-amz-date:20251211T180022Z
+x-amz-security-token:IQoJb3JpZ2luX2VjECkaDmFwLXNvdXRoZWFzdC0xIkgwRgIhAL9W1959l3cBPenzmIkYxpkVXdBM9VfpY9zo8qWmew7wAiEAj+ejXUZvKSe9ho7qibq1Idqk+7GP4jxwtT/wXkLYhcgqsQII8v//////////ARAAGgw5ODM0MjY0ODMzODIiDDqntHiN9lCfgO4fBiqFAlGN8PYu4QRevqBHbx4IwBoaFl9Z/Ss+WaJoFbFxYrDR+wfy2BzkqAKYIQNbSqtm4dJUxxK+9WE03KzGoRiUzfDvMh6nSVKI/R83OZmEHUd6xuN92WcW5JBHwAPji2hl8ETU1ZojqqbSy3x+M5ygipTKdvVkZ6UlaYZ5P+4RH1tGgjOZEgESseEz57YSpT3NsiKa8t1pv6759yJjq+jfrSZ3ozpzuVmg7nBTXRytGZfswevrpOUY4eAmpPiJSHReWyZzf4/qm2KmNHzHYf4E4u92ILD6BjCjHBne256045RQdtR40BizJeTdsb8Tx+XdrXcEJNn1d17eJ2mVhKQcWxnVb+PUgzD9+uvJBjqcAf07Sq4xDUCSKTQgaxj9rSgijsBnrfMxiVqyid0Fv+UbsuiHhd5ysNca4s0B7YoVX1xnpzsExHZn9t88c6wEGZvcE4tn574yl4U83XGfU0T0f/W4LUNf8PPq6wgDMwa9IkzCmQipTckRWYZ31G49a4Gwq+7mV91kjWNMnUOLy52vPSYPxsGbDCFmNqIuanE9NgvPKpS2ba+Rrz3zwA==
+
+content-type;host;x-amz-date;x-amz-security-token
+b6359072c78d70ebee1e81adcbab4f01bf2c23245fa365ef83fe8f1f955085e2
+2025-12-12 02:00:22,669 - MainThread - botocore.auth - DEBUG - StringToSign:
+AWS4-HMAC-SHA256
+20251211T180022Z
+20251211/us-east-1/iam/aws4_request
+ee9e321d0637e9c91090eb46e75970974404e3733c95f2966033ec2fd86f0bb8
+2025-12-12 02:00:22,669 - MainThread - botocore.auth - DEBUG - Signature:
+daf91fdbd0c9991728b0045493b9530a45d97dae009affe594a1f2e735f3e4fa
+2025-12-12 02:00:22,669 - MainThread - botocore.hooks - DEBUG - Event request-created.iam.ListUsers: calling handler <bound method UserAgentString.rebuild_and_replace_user_agent_handler of <botocore.useragent.UserAgentString object at 0x10d880f50>>
+2025-12-12 02:00:22,669 - MainThread - botocore.endpoint - DEBUG - Sending http request: <AWSPreparedRequest stream_output=False, method=POST, url=https://iam.amazonaws.com/, headers={'Content-Type': b'application/x-www-form-urlencoded; charset=utf-8', 'User-Agent': b'aws-cli/2.32.11 md/awscrt#0.29.1 ua/2.1 os/macos#25.1.0 md/arch#arm64 lang/python#3.13.9 md/pyimpl#CPython m/Z,b,o,n,E,i,C cfg/retry-mode#standard md/installer#exe sid/318040868f55 md/prompt#off md/command#iam.list-users', 'X-Amz-Date': b'20251211T180022Z', 'X-Amz-Security-Token': b'IQoJb3JpZ2luX2VjECkaDmFwLXNvdXRoZWFzdC0xIkgwRgIhAL9W1959l3cBPenzmIkYxpkVXdBM9VfpY9zo8qWmew7wAiEAj+ejXUZvKSe9ho7qibq1Idqk+7GP4jxwtT/wXkLYhcgqsQII8v//////////ARAAGgw5ODM0MjY0ODMzODIiDDqntHiN9lCfgO4fBiqFAlGN8PYu4QRevqBHbx4IwBoaFl9Z/Ss+WaJoFbFxYrDR+wfy2BzkqAKYIQNbSqtm4dJUxxK+9WE03KzGoRiUzfDvMh6nSVKI/R83OZmEHUd6xuN92WcW5JBHwAPji2hl8ETU1ZojqqbSy3x+M5ygipTKdvVkZ6UlaYZ5P+4RH1tGgjOZEgESseEz57YSpT3NsiKa8t1pv6759yJjq+jfrSZ3ozpzuVmg7nBTXRytGZfswevrpOUY4eAmpPiJSHReWyZzf4/qm2KmNHzHYf4E4u92ILD6BjCjHBne256045RQdtR40BizJeTdsb8Tx+XdrXcEJNn1d17eJ2mVhKQcWxnVb+PUgzD9+uvJBjqcAf07Sq4xDUCSKTQgaxj9rSgijsBnrfMxiVqyid0Fv+UbsuiHhd5ysNca4s0B7YoVX1xnpzsExHZn9t88c6wEGZvcE4tn574yl4U83XGfU0T0f/W4LUNf8PPq6wgDMwa9IkzCmQipTckRWYZ31G49a4Gwq+7mV91kjWNMnUOLy52vPSYPxsGbDCFmNqIuanE9NgvPKpS2ba+Rrz3zwA==', 'Authorization': b'AWS4-HMAC-SHA256 Credential=ASIA6J6GJIS3HTYEZLBE/20251211/us-east-1/iam/aws4_request, SignedHeaders=content-type;host;x-amz-date;x-amz-security-token, Signature=daf91fdbd0c9991728b0045493b9530a45d97dae009affe594a1f2e735f3e4fa', 'Content-Length': '35'}>
+2025-12-12 02:00:22,669 - MainThread - botocore.httpsession - DEBUG - Certificate path: /usr/local/aws-cli/awscli/botocore/cacert.pem
+2025-12-12 02:00:22,669 - MainThread - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): iam.amazonaws.com:443
+2025-12-12 02:00:24,023 - MainThread - urllib3.connectionpool - DEBUG - https://iam.amazonaws.com:443 "POST / HTTP/1.1" 200 929
+2025-12-12 02:00:24,024 - MainThread - botocore.parsers - DEBUG - Response headers: {'Date': 'Thu, 11 Dec 2025 18:00:24 GMT', 'x-amzn-RequestId': '8ddadccb-9d6a-425d-8d3f-861953671755', 'Content-Type': 'text/xml', 'Content-Length': '929'}
+2025-12-12 02:00:24,024 - MainThread - botocore.parsers - DEBUG - Response body:
+b'<ListUsersResponse xmlns="https://iam.amazonaws.com/doc/2010-05-08/">\n  <ListUsersResult>\n    <IsTruncated>false</IsTruncated>\n    <Users>\n      <member>\n        <Path>/</Path>\n        <PasswordLastUsed>2025-12-11T12:33:01Z</PasswordLastUsed>\n        <UserName>master-console-admin</UserName>\n        <Arn>arn:aws:iam::983426483382:user/master-console-admin</Arn>\n        <UserId>AIDA6J6GJIS3DTDP567QY</UserId>\n        <CreateDate>2025-12-07T16:47:17Z</CreateDate>\n      </member>\n      <member>\n        <Path>/</Path>\n        <UserName>master-programmatic-admin</UserName>\n        <Arn>arn:aws:iam::983426483382:user/master-programmatic-admin</Arn>\n        <UserId>AIDA6J6GJIS3O7ZJTTFNR</UserId>\n        <CreateDate>2025-12-08T16:56:19Z</CreateDate>\n      </member>\n    </Users>\n  </ListUsersResult>\n  <ResponseMetadata>\n    <RequestId>8ddadccb-9d6a-425d-8d3f-861953671755</RequestId>\n  </ResponseMetadata>\n</ListUsersResponse>\n'
+2025-12-12 02:00:24,027 - MainThread - botocore.hooks - DEBUG - Event needs-retry.iam.ListUsers: calling handler <bound method RetryHandler.needs_retry of <botocore.retries.standard.RetryHandler object at 0x10d11fe00>>
+2025-12-12 02:00:24,027 - MainThread - botocore.retries.standard - DEBUG - Not retrying request.
+2025-12-12 02:00:24,027 - MainThread - botocore.hooks - DEBUG - Event after-call.iam.ListUsers: calling handler <function json_decode_policies at 0x10759ca40>
+2025-12-12 02:00:24,027 - MainThread - botocore.hooks - DEBUG - Event after-call.iam.ListUsers: calling handler <bound method RetryQuotaChecker.release_retry_quota of <botocore.retries.standard.RetryQuotaChecker object at 0x10d11ecf0>>
+{
+    "Users": [
+        {
+            "Path": "/",
+            "UserName": "master-console-admin",
+            "UserId": "AIDA6J6GJIS3DTDP567QY",
+            "Arn": "arn:aws:iam::983426483382:user/master-console-admin",
+            "CreateDate": "2025-12-07T16:47:17+00:00",
+            "PasswordLastUsed": "2025-12-11T12:33:01+00:00"
+        },
+        {
+            "Path": "/",
+            "UserName": "master-programmatic-admin",
+            "UserId": "AIDA6J6GJIS3O7ZJTTFNR",
+            "Arn": "arn:aws:iam::983426483382:user/master-programmatic-admin",
+            "CreateDate": "2025-12-08T16:56:19+00:00"
+        }
+    ]
+}

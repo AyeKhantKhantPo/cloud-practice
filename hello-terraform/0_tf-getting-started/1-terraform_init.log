@@ -1,0 +1,109 @@
+2026-01-19T00:27:05.358+0800 [INFO]  Terraform version: 1.14.2
+2026-01-19T00:27:05.358+0800 [DEBUG] using github.com/hashicorp/go-tfe v1.94.0
+2026-01-19T00:27:05.358+0800 [DEBUG] using github.com/hashicorp/hcl/v2 v2.24.0
+2026-01-19T00:27:05.358+0800 [DEBUG] using github.com/hashicorp/terraform-svchost v0.1.1
+2026-01-19T00:27:05.358+0800 [DEBUG] using github.com/zclconf/go-cty v1.16.3
+2026-01-19T00:27:05.358+0800 [INFO]  Go runtime version: go1.25.5
+2026-01-19T00:27:05.358+0800 [INFO]  CLI args: []string{"terraform", "init"}
+2026-01-19T00:27:05.358+0800 [DEBUG] Attempting to open CLI config file: /Users/ayekhantkhantpo/.terraformrc
+2026-01-19T00:27:05.358+0800 [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2026-01-19T00:27:05.358+0800 [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2026-01-19T00:27:05.358+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/.terraform.d/plugins
+2026-01-19T00:27:05.358+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/Library/Application Support/io.terraform/plugins
+2026-01-19T00:27:05.358+0800 [DEBUG] ignoring non-existing provider search directory /Library/Application Support/io.terraform/plugins
+2026-01-19T00:27:05.359+0800 [INFO]  CLI command args: []string{"init"}
+2026-01-19T00:27:05.360+0800 [DEBUG] checking for provisioner in "."
+2026-01-19T00:27:05.360+0800 [DEBUG] checking for provisioner in "/opt/homebrew/bin"
+2026-01-19T00:27:05.360+0800 [DEBUG] Service discovery for registry.terraform.io at https://registry.terraform.io/.well-known/terraform.json
+2026-01-19T00:27:05.449+0800 [DEBUG] GET https://registry.terraform.io/v1/providers/hashicorp/aws/versions
+2026-01-19T00:27:05.506+0800 [DEBUG] GET https://registry.terraform.io/v1/providers/hashicorp/aws/6.28.0/download/darwin/arm64
+2026-01-19T00:27:05.578+0800 [DEBUG] GET https://releases.hashicorp.com/terraform-provider-aws/6.28.0/terraform-provider-aws_6.28.0_SHA256SUMS
+2026-01-19T00:27:05.701+0800 [DEBUG] GET https://releases.hashicorp.com/terraform-provider-aws/6.28.0/terraform-provider-aws_6.28.0_SHA256SUMS.72D7468F.sig
+2026-01-19T00:27:44.276+0800 [DEBUG] Provider signed by 34365D9472D7468F HashiCorp Security (hashicorp.com/security) <security@hashicorp.com>
+2026-01-19T00:28:03.160+0800 [INFO]  Terraform version: 1.14.2
+2026-01-19T00:28:03.161+0800 [DEBUG] using github.com/hashicorp/go-tfe v1.94.0
+2026-01-19T00:28:03.161+0800 [DEBUG] using github.com/hashicorp/hcl/v2 v2.24.0
+2026-01-19T00:28:03.161+0800 [DEBUG] using github.com/hashicorp/terraform-svchost v0.1.1
+2026-01-19T00:28:03.161+0800 [DEBUG] using github.com/zclconf/go-cty v1.16.3
+2026-01-19T00:28:03.161+0800 [INFO]  Go runtime version: go1.25.5
+2026-01-19T00:28:03.161+0800 [INFO]  CLI args: []string{"terraform", "init"}
+2026-01-19T00:28:03.161+0800 [DEBUG] Attempting to open CLI config file: /Users/ayekhantkhantpo/.terraformrc
+2026-01-19T00:28:03.161+0800 [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2026-01-19T00:28:03.161+0800 [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2026-01-19T00:28:03.161+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/.terraform.d/plugins
+2026-01-19T00:28:03.161+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/Library/Application Support/io.terraform/plugins
+2026-01-19T00:28:03.161+0800 [DEBUG] ignoring non-existing provider search directory /Library/Application Support/io.terraform/plugins
+2026-01-19T00:28:03.161+0800 [INFO]  CLI command args: []string{"init"}
+2026-01-19T00:28:03.822+0800 [DEBUG] checking for provisioner in "."
+2026-01-19T00:28:03.822+0800 [DEBUG] checking for provisioner in "/opt/homebrew/bin"
+2026-01-19T00:28:03.823+0800 [DEBUG] Service discovery for registry.terraform.io at https://registry.terraform.io/.well-known/terraform.json
+2026-01-19T00:28:03.914+0800 [DEBUG] GET https://registry.terraform.io/v1/providers/hashicorp/azurerm/versions
+2026-01-19T00:28:04.209+0800 [DEBUG] GET https://registry.terraform.io/v1/providers/hashicorp/aws/versions
+2026-01-19T00:28:04.268+0800 [DEBUG] GET https://registry.terraform.io/v1/providers/hashicorp/azurerm/4.57.0/download/darwin/arm64
+2026-01-19T00:28:04.314+0800 [DEBUG] GET https://releases.hashicorp.com/terraform-provider-azurerm/4.57.0/terraform-provider-azurerm_4.57.0_SHA256SUMS
+2026-01-19T00:28:04.394+0800 [DEBUG] GET https://releases.hashicorp.com/terraform-provider-azurerm/4.57.0/terraform-provider-azurerm_4.57.0_SHA256SUMS.72D7468F.sig
+2026-01-19T00:28:16.064+0800 [DEBUG] Provider signed by 34365D9472D7468F HashiCorp Security (hashicorp.com/security) <security@hashicorp.com>
+2026-01-19T00:28:48.957+0800 [INFO]  Terraform version: 1.14.2
+2026-01-19T00:28:48.957+0800 [DEBUG] using github.com/hashicorp/go-tfe v1.94.0
+2026-01-19T00:28:48.957+0800 [DEBUG] using github.com/hashicorp/hcl/v2 v2.24.0
+2026-01-19T00:28:48.957+0800 [DEBUG] using github.com/hashicorp/terraform-svchost v0.1.1
+2026-01-19T00:28:48.957+0800 [DEBUG] using github.com/zclconf/go-cty v1.16.3
+2026-01-19T00:28:48.957+0800 [INFO]  Go runtime version: go1.25.5
+2026-01-19T00:28:48.957+0800 [INFO]  CLI args: []string{"terraform", "init"}
+2026-01-19T00:28:48.957+0800 [DEBUG] Attempting to open CLI config file: /Users/ayekhantkhantpo/.terraformrc
+2026-01-19T00:28:48.957+0800 [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2026-01-19T00:28:48.957+0800 [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2026-01-19T00:28:48.957+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/.terraform.d/plugins
+2026-01-19T00:28:48.957+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/Library/Application Support/io.terraform/plugins
+2026-01-19T00:28:48.958+0800 [DEBUG] ignoring non-existing provider search directory /Library/Application Support/io.terraform/plugins
+2026-01-19T00:28:48.958+0800 [INFO]  CLI command args: []string{"init"}
+2026-01-19T00:28:49.796+0800 [DEBUG] checking for provisioner in "."
+2026-01-19T00:28:49.797+0800 [DEBUG] checking for provisioner in "/opt/homebrew/bin"
+2026-01-19T00:28:49.798+0800 [DEBUG] Service discovery for registry.terraform.io at https://registry.terraform.io/.well-known/terraform.json
+2026-01-19T00:28:49.910+0800 [DEBUG] GET https://registry.terraform.io/v1/providers/kreuzwerker/docker/versions
+2026-01-19T00:28:50.213+0800 [DEBUG] GET https://registry.terraform.io/v1/providers/hashicorp/aws/versions
+2026-01-19T00:28:50.273+0800 [DEBUG] GET https://registry.terraform.io/v1/providers/hashicorp/azurerm/versions
+2026-01-19T00:28:50.339+0800 [DEBUG] GET https://registry.terraform.io/v1/providers/hashicorp/kubernetes/versions
+2026-01-19T00:28:50.619+0800 [DEBUG] GET https://registry.terraform.io/v1/providers/kreuzwerker/docker/3.6.2/download/darwin/arm64
+2026-01-19T00:28:50.679+0800 [DEBUG] GET https://github.com/kreuzwerker/terraform-provider-docker/releases/download/v3.6.2/terraform-provider-docker_3.6.2_SHA256SUMS
+2026-01-19T00:28:51.614+0800 [DEBUG] GET https://github.com/kreuzwerker/terraform-provider-docker/releases/download/v3.6.2/terraform-provider-docker_3.6.2_SHA256SUMS.sig
+2026-01-19T00:28:58.567+0800 [WARN]  expired openpgp key from xwbot <github.xwbot@kreuzwerker.de>
+2026-01-19T00:28:58.567+0800 [DEBUG] Provider signed by BD080C4571C6104C xwbot <github.xwbot@kreuzwerker.de>
+2026-01-19T00:28:59.879+0800 [DEBUG] GET https://registry.terraform.io/v1/providers/hashicorp/kubernetes/3.0.1/download/darwin/arm64
+2026-01-19T00:28:59.957+0800 [DEBUG] GET https://releases.hashicorp.com/terraform-provider-kubernetes/3.0.1/terraform-provider-kubernetes_3.0.1_SHA256SUMS
+2026-01-19T00:29:00.054+0800 [DEBUG] GET https://releases.hashicorp.com/terraform-provider-kubernetes/3.0.1/terraform-provider-kubernetes_3.0.1_SHA256SUMS.72D7468F.sig
+2026-01-19T00:29:03.549+0800 [DEBUG] Provider signed by 34365D9472D7468F HashiCorp Security (hashicorp.com/security) <security@hashicorp.com>
+2026-01-19T00:29:23.607+0800 [INFO]  Terraform version: 1.14.2
+2026-01-19T00:29:23.608+0800 [DEBUG] using github.com/hashicorp/go-tfe v1.94.0
+2026-01-19T00:29:23.608+0800 [DEBUG] using github.com/hashicorp/hcl/v2 v2.24.0
+2026-01-19T00:29:23.608+0800 [DEBUG] using github.com/hashicorp/terraform-svchost v0.1.1
+2026-01-19T00:29:23.608+0800 [DEBUG] using github.com/zclconf/go-cty v1.16.3
+2026-01-19T00:29:23.608+0800 [INFO]  Go runtime version: go1.25.5
+2026-01-19T00:29:23.608+0800 [INFO]  CLI args: []string{"terraform", "providers"}
+2026-01-19T00:29:23.608+0800 [DEBUG] Attempting to open CLI config file: /Users/ayekhantkhantpo/.terraformrc
+2026-01-19T00:29:23.608+0800 [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2026-01-19T00:29:23.608+0800 [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2026-01-19T00:29:23.608+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/.terraform.d/plugins
+2026-01-19T00:29:23.608+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/Library/Application Support/io.terraform/plugins
+2026-01-19T00:29:23.608+0800 [DEBUG] ignoring non-existing provider search directory /Library/Application Support/io.terraform/plugins
+2026-01-19T00:29:23.608+0800 [INFO]  CLI command args: []string{"providers"}
+2026-01-19T00:29:24.599+0800 [DEBUG] checking for provisioner in "."
+2026-01-19T00:29:24.599+0800 [DEBUG] checking for provisioner in "/opt/homebrew/bin"
+2026-01-19T00:30:38.319+0800 [INFO]  Terraform version: 1.14.2
+2026-01-19T00:30:38.319+0800 [DEBUG] using github.com/hashicorp/go-tfe v1.94.0
+2026-01-19T00:30:38.319+0800 [DEBUG] using github.com/hashicorp/hcl/v2 v2.24.0
+2026-01-19T00:30:38.319+0800 [DEBUG] using github.com/hashicorp/terraform-svchost v0.1.1
+2026-01-19T00:30:38.319+0800 [DEBUG] using github.com/zclconf/go-cty v1.16.3
+2026-01-19T00:30:38.319+0800 [INFO]  Go runtime version: go1.25.5
+2026-01-19T00:30:38.319+0800 [INFO]  CLI args: []string{"terraform", "init"}
+2026-01-19T00:30:38.320+0800 [DEBUG] Attempting to open CLI config file: /Users/ayekhantkhantpo/.terraformrc
+2026-01-19T00:30:38.320+0800 [DEBUG] File doesn't exist, but doesn't need to. Ignoring.
+2026-01-19T00:30:38.320+0800 [DEBUG] ignoring non-existing provider search directory terraform.d/plugins
+2026-01-19T00:30:38.320+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/.terraform.d/plugins
+2026-01-19T00:30:38.320+0800 [DEBUG] ignoring non-existing provider search directory /Users/ayekhantkhantpo/Library/Application Support/io.terraform/plugins
+2026-01-19T00:30:38.320+0800 [DEBUG] ignoring non-existing provider search directory /Library/Application Support/io.terraform/plugins
+2026-01-19T00:30:38.321+0800 [INFO]  CLI command args: []string{"init"}
+2026-01-19T00:30:39.297+0800 [DEBUG] checking for provisioner in "."
+2026-01-19T00:30:39.298+0800 [DEBUG] checking for provisioner in "/opt/homebrew/bin"
+2026-01-19T00:30:39.302+0800 [DEBUG] Service discovery for registry.terraform.io at https://registry.terraform.io/.well-known/terraform.json
+2026-01-19T00:30:39.397+0800 [DEBUG] GET https://registry.terraform.io/v1/providers/hashicorp/aws/versions
